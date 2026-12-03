@@ -48,15 +48,29 @@ go_norm = {norm(k): (k, go_value(v)) for k, v in GO.items()}
 # AA and Go list the same model under different product names. Verified against
 # Go canonical_id reflection/beam-1.0-501b-a23b and AA slug reflection-beam.
 GO_ALIASES = {
-    'beam10': 'Beam Free',        # AA Beam 1.0 / Go Beam Free — canonical reflection/beam-1.0-501b-a23b
-    'tencenthy4': 'Hy4 New',      # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04)
+    # AA Beam 1.0 / Go Beam — canonical reflection/beam-1.0-501b-a23b.
+    # Go renames the badge over time ("Beam Free" -> "Beam New" ...); try each.
+    'beam10': ['Beam New', 'Beam Free', 'Beam'],
+    # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04).
+    'tencenthy4': ['Hy4 New', 'Hy4'],
+}
+# Display name override: go-limits is keyed by the badge-stripped console name,
+# but the model's actual product name (as served by the API) is different.
+GO_DISPLAY = {
+    'beam10': 'Beam Contributor',
 }
 
 def match(name):
     n = norm(name)
     if n in GO_ALIASES:
-        go_name = GO_ALIASES[n]
-        return (norm(go_name), go_name, go_norm[norm(go_name)][1])
+        candidates = GO_ALIASES[n]
+        if isinstance(candidates, str):
+            candidates = [candidates]
+        for go_name in candidates:
+            gn = norm(go_name)
+            if gn in go_norm:
+                display = GO_DISPLAY.get(n, go_name)
+                return (gn, display, go_norm[gn][1])
     # exact
     if n in go_norm:
         orig, rec = go_norm[n]
