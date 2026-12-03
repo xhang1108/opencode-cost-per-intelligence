@@ -29,6 +29,11 @@
     "contributor": false,
     "limited_regions": false
   },
+  "GLM-5.4 New": {
+    "limit": 15.0,
+    "contributor": false,
+    "limited_regions": false
+  },
   "GPT-5.6 Luna": {
     "limit": 15.0,
     "contributor": false,
