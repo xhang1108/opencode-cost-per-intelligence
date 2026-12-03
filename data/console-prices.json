@@ -1,15 +1,4 @@
 {
-  "beamfree": {
-    "name": "Beam Free",
-    "input": 0.0,
-    "output": 0.0,
-    "cache_read": 0.0,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": true,
-    "label_pct": null
-  },
   "bigpickle": {
     "name": "Big Pickle",
     "input": 0.0,
@@ -774,17 +763,6 @@
     "input": 0.95,
     "output": 4.0,
     "cache_read": 0.16,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": false,
-    "label_pct": null
-  },
-  "kimik27code": {
-    "name": "Kimi K2.7 Code",
-    "input": 0.95,
-    "output": 4.0,
-    "cache_read": 0.19,
     "list_input": null,
     "list_output": null,
     "list_cache_read": null,

@@ -1,7 +1,7 @@
 {
-  "Beam Free": {
+  "Beam New": {
     "limit": null,
-    "contributor": false,
+    "contributor": true,
     "limited_regions": true
   },
   "Claude Haiku 5.5": {
@@ -16,11 +16,6 @@
   },
   "DeepSeek V4.1 Flash 1017": {
     "limit": 100.0,
-    "contributor": false,
-    "limited_regions": false
-  },
-  "GLM-5.2": {
-    "limit": 60.0,
     "contributor": false,
     "limited_regions": false
   },
@@ -45,7 +40,7 @@
     "limited_regions": false
   },
   "Gemini 4 Argon": {
-    "limit": 30.0,
+    "limit": 15.0,
     "contributor": false,
     "limited_regions": false
   },
@@ -54,23 +49,18 @@
     "contributor": false,
     "limited_regions": false
   },
-  "HungerG Free New": {
-    "limit": null,
-    "contributor": false,
-    "limited_regions": false
-  },
   "Hy3": {
     "limit": 60.0,
     "contributor": false,
     "limited_regions": false
   },
-  "Hy4 New": {
+  "Hy4": {
     "limit": 60.0,
     "contributor": false,
     "limited_regions": false
   },
-  "Hy4 flash Free New": {
-    "limit": null,
+  "Hy4 flash New": {
+    "limit": 100.0,
     "contributor": false,
     "limited_regions": false
   },
@@ -84,11 +74,6 @@
     "contributor": true,
     "limited_regions": false
   },
-  "Kimi K2.7 Code": {
-    "limit": 60.0,
-    "contributor": false,
-    "limited_regions": false
-  },
   "Kimi K3": {
     "limit": 15.0,
     "contributor": false,
@@ -99,7 +84,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "LongCat 2.5 New": {
+  "LongCat-2.5": {
     "limit": 60.0,
     "contributor": false,
     "limited_regions": false
@@ -149,12 +134,12 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Qwen4 Max New": {
+  "Qwen4 Max": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false
   },
-  "Step 5 Preview": {
+  "Step 5 New": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false

@@ -53,6 +53,8 @@ GO_ALIASES = {
     'beam10': ['Beam New', 'Beam Free', 'Beam'],
     # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04).
     'tencenthy4': ['Hy4 New', 'Hy4'],
+    # AA Tencent Hy4 Flash / Go Hy4 flash — canonical tencent/hy4-flash (release 2026-11-30).
+    'tencenthy4flash': ['Hy4 flash New', 'Hy4 flash'],
 }
 # Display name override: go-limits is keyed by the badge-stripped console name,
 # but the model's actual product name (as served by the API) is different.
@@ -229,6 +231,22 @@ for r in rows:
         r['go_effective_cost_per_task_discounted'] = None
 
 rows.sort(key=lambda r: r['cost_per_intelligence_point'])
+
+# Guard: a Go model that has an AA-scored counterpart but did not land in
+# merged.json means an alias is missing (e.g. a renamed/new model). Fail the
+# build so CI turns red instead of silently dropping the model.
+go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
+uncaptured = sorted(set(GO) - go_in_merged)
+if uncaptured:
+    print('uncaptured Go models:', ', '.join(uncaptured))
+scored_aa = [m for m in AA['models']
+             if m.get('intelligence_index') is not None and m.get('cost_per_task') is not None]
+actionable = [g for g in uncaptured
+              if any(norm(g) and (norm(g) in norm(m['slug']) or norm(m['slug']) in norm(g))
+                    for m in scored_aa)]
+if actionable:
+    print('ACTION REQUIRED - Go models with an AA score not captured:', ', '.join(actionable))
+    raise SystemExit(1)
 
 with open(os.path.join(BASE,'data','merged.json'),'w',encoding='utf-8') as f:
     json.dump({'intelligence_index_version': AA.get('intelligence_index_version'), 'plan_price': PLAN_PRICE,
