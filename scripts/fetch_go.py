@@ -42,7 +42,7 @@ def today():
 
 # Badge -> output flag. "Free" / "New" stay: they are part of the name.
 BADGES = {'Contributor': 'contributor', 'Limited regions': 'limited_regions'}
-DROP = ('Limited time',)
+DROP = ('Limited time', 'New')
 
 
 def split_badges(label):

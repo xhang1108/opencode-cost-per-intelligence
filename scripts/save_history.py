@@ -37,6 +37,10 @@ def signature(merged):
         # Use the Go name when present; otherwise strip AA's reasoning-tier
         # suffix so every tier of a model collapses to one key.
         name = row.get('go_model') or re.sub(r'\s*\([^)]*\)\s*$', '', row.get('name') or '')
+        # Go badges are not part of the product name: drop 'New' so a badge
+        # rename does not show up as a model add/remove.
+        name = re.sub(r'\bNew\b', '', name or '')
+        name = re.sub(r'\s+', ' ', name).strip()
         if not name:
             continue
         limit = row.get('go_monthly_limit')

@@ -52,9 +52,10 @@ GO_ALIASES = {
     # Go renames the badge over time ("Beam Free" -> "Beam New" ...); try each.
     'beam10': ['Beam New', 'Beam Free', 'Beam'],
     # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04).
-    'tencenthy4': ['Hy4 New', 'Hy4'],
+    # "New" is a Go badge, not part of the product name; match the stripped form first.
+    'tencenthy4': ['Hy4', 'Hy4 New'],
     # AA Tencent Hy4 Flash / Go Hy4 flash — canonical tencent/hy4-flash (release 2026-11-30).
-    'tencenthy4flash': ['Hy4 flash New', 'Hy4 flash'],
+    'tencenthy4flash': ['Hy4 flash', 'Hy4 flash New'],
 }
 # Display name override: go-limits is keyed by the badge-stripped console name,
 # but the model's actual product name (as served by the API) is different.
@@ -236,7 +237,12 @@ rows.sort(key=lambda r: r['cost_per_intelligence_point'])
 # merged.json means an alias is missing (e.g. a renamed/new model). Fail the
 # build so CI turns red instead of silently dropping the model.
 go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
-uncaptured = sorted(set(GO) - go_in_merged)
+# A Go model counts as captured when a merged row's go_model starts with it,
+# so renamed/badged variants (e.g. "Beam" -> "Beam Contributor") do not
+# create false uncaptured entries.
+go_in_merged_norm = [norm(v) for v in go_in_merged]
+uncaptured = sorted(g for g in GO
+                    if not any(norm(g) and m.startswith(norm(g)) for m in go_in_merged_norm))
 if uncaptured:
     print('uncaptured Go models:', ', '.join(uncaptured))
 scored_aa = [m for m in AA['models']

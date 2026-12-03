@@ -57,13 +57,8 @@
       "build_date": "2026-12-03",
       "changes": [
         "Gemini 4 Argon limit: 30 → 15",
-        "Hy4 limit: none → 60",
-        "Hy4 New limit: 60 → none",
-        "Hy4 flash New limit: none → 100",
-        "Qwen4 Max limit: none → 15",
-        "Qwen4 Max New limit: 15 → none",
-        "Step 5 New limit: none → 15",
-        "Step 5 Preview limit: 15 → none",
+        "Hy4 flash limit: none → 100",
+        "Step 5 limit: none → 15",
         "AA models added: amazon-ergo, tencent-hy4-flash"
       ]
     }

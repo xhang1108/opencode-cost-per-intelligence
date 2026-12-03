@@ -1,5 +1,5 @@
 {
-  "Beam New": {
+  "Beam": {
     "limit": null,
     "contributor": true,
     "limited_regions": true
@@ -29,7 +29,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "GLM-5.4 New": {
+  "GLM-5.4": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false
@@ -64,7 +64,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Hy4 flash New": {
+  "Hy4 flash": {
     "limit": 100.0,
     "contributor": false,
     "limited_regions": false
@@ -144,7 +144,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Step 5 New": {
+  "Step 5": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false
