@@ -84,11 +84,12 @@ def diff_signatures(old, new):
                 lines.append(f'{name} {label}: {fmt(was, suffix)} → {fmt(now, suffix)}')
     # AA cost/task: report only material moves so a refresh doesn't churn nodes.
     old_costs, new_costs = old.get('aa_costs') or {}, new.get('aa_costs') or {}
-    added, removed = len(set(new_costs) - set(old_costs)), len(set(old_costs) - set(new_costs))
+    added = sorted(set(new_costs) - set(old_costs))
+    removed = sorted(set(old_costs) - set(new_costs))
     if added:
-        lines.append(f'AA models added: {added}')
+        lines.append('AA models added: ' + ', '.join(added))
     if removed:
-        lines.append(f'AA models removed: {removed}')
+        lines.append('AA models removed: ' + ', '.join(removed))
     rels = []
     for slug in set(old_costs) & set(new_costs):
         was, now = old_costs[slug], new_costs[slug]

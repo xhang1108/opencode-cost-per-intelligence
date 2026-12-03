@@ -5,7 +5,7 @@
       "snapshot_date": "2026-11-21",
       "build_date": "2026-11-22",
       "changes": [
-        "Hy4 New limit: none → 60"
+        "Hy4 New limit: none â†’ 60"
       ]
     },
     {
@@ -13,9 +13,9 @@
       "snapshot_date": "2026-11-21",
       "build_date": "2026-11-22",
       "changes": [
-        "DeepSeek V4.1 Flash 1017 discount: none → 60%",
-        "GLM-5.3 discount: none → 60%",
-        "Gemini 4 Argon discount: none → 50%"
+        "DeepSeek V4.1 Flash 1017 discount: none â†’ 60%",
+        "GLM-5.3 discount: none â†’ 60%",
+        "Gemini 4 Argon discount: none â†’ 50%"
       ]
     },
     {
@@ -23,7 +23,7 @@
       "snapshot_date": "2026-11-23",
       "build_date": "2026-11-23",
       "changes": [
-        "GLM-5.3 limit: 500 → 200"
+        "GLM-5.3 limit: 500 â†’ 200"
       ]
     },
     {
@@ -32,7 +32,7 @@
       "build_date": "2026-11-25",
       "changes": [
         "AA models removed: 1",
-        "Kimi K3.1 Pro limit: 15 → 60"
+        "Kimi K3.1 Pro limit: 15 â†’ 60"
       ]
     },
     {
@@ -56,15 +56,15 @@
       "snapshot_date": "2026-12-03",
       "build_date": "2026-12-03",
       "changes": [
-        "Gemini 4 Argon limit: 30 → 15",
-        "Hy4 limit: none → 60",
-        "Hy4 New limit: 60 → none",
-        "Hy4 flash New limit: none → 100",
-        "Qwen4 Max limit: none → 15",
-        "Qwen4 Max New limit: 15 → none",
-        "Step 5 New limit: none → 15",
-        "Step 5 Preview limit: 15 → none",
-        "AA models added: 2"
+        "Gemini 4 Argon limit: 30 â†’ 15",
+        "Hy4 limit: none â†’ 60",
+        "Hy4 New limit: 60 â†’ none",
+        "Hy4 flash New limit: none â†’ 100",
+        "Qwen4 Max limit: none â†’ 15",
+        "Qwen4 Max New limit: 15 â†’ none",
+        "Step 5 New limit: none â†’ 15",
+        "Step 5 Preview limit: 15 â†’ none",
+        "AA models added: amazon-ergo, tencent-hy4-flash"
       ]
     }
   ]
