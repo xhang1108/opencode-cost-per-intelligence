@@ -31,7 +31,7 @@
       "snapshot_date": "2026-11-25",
       "build_date": "2026-11-25",
       "changes": [
-        "AA models removed: 1",
+        "AA models removed: granite-4-2-8b",
         "Kimi K3.1 Pro limit: 15 → 60"
       ]
     },
@@ -40,7 +40,7 @@
       "snapshot_date": "2026-11-27",
       "build_date": "2026-11-27",
       "changes": [
-        "AA models added: 3"
+        "AA models added: ernie-5-5-flash, gemma-4-26b-a4b, quasar-1-2-358b"
       ]
     },
     {
@@ -48,7 +48,7 @@
       "snapshot_date": "2026-11-30",
       "build_date": "2026-11-30",
       "changes": [
-        "AA models added: 1"
+        "AA models added: step-5-preview"
       ]
     },
     {
