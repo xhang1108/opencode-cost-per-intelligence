@@ -685,7 +685,7 @@ function setSelected(slug, from){
 
 async function init(){
   try {
-    const res = await fetch('data/merged.json');
+    const res = await fetch('data/merged.json', {cache:'no-store'});
     if(!res.ok) throw new Error('HTTP '+res.status);
     data = await res.json();
   } catch(e) {
@@ -890,7 +890,7 @@ async function init(){
 async function initHistory(){
   const panel = document.getElementById('historyPanel');
   try{
-    const res = await fetch('data/history/index.json');
+    const res = await fetch('data/history/index.json', {cache:'no-store'});
     if(!res.ok) throw new Error('HTTP '+res.status);
     const idx = await res.json();
     historyEntries = Array.isArray(idx && idx.entries) ? idx.entries : [];
