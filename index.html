@@ -41,6 +41,7 @@
   .toggle-row{display:inline-flex;gap:var(--gap);align-items:center;margin-left:auto}
   .switch-name{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--faint)}
   .note{font-family:var(--mono);font-size:10px;color:var(--faint)}
+  #historyChanges{white-space:pre-line;line-height:1.5}
   .note:empty{display:none}
   .history-ctrl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .history-slider{width:100%;margin:6px 0 2px;accent-color:var(--accent);cursor:pointer}
@@ -952,7 +953,7 @@ function renderHistoryLabel(){
   dateEl.textContent = e ? (isLatest ? 'Latest' : 'Viewing '+fmtDay(e.date)) : '—';
   dateEl.classList.toggle('viewing', !isLatest);
   document.getElementById('historyLatest').disabled = isLatest;
-  document.getElementById('historyChanges').textContent = e && e.changes ? e.changes.join(' · ') : '';
+  document.getElementById('historyChanges').textContent = e && e.changes ? e.changes.map(c=>'• '+c).join('\n') : '';
   document.querySelectorAll('.history-tick').forEach((t,ti)=>t.classList.toggle('current', ti===i));
 }
 
