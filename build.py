@@ -10,6 +10,16 @@ CONSOLE_PATH = os.path.join(BASE,'data','console-prices.json')
 CONSOLE = json.load(open(CONSOLE_PATH,encoding='utf-8')) if os.path.exists(CONSOLE_PATH) else {}
 PLAN_PRICE = 10.0
 
+# Console discount expiry overrides (docs note: "applies through <date>").
+# Upstream pricing tables can lag the note, so enforce the published end date here.
+DISCOUNT_EXPIRY = {
+    'Gemini 4 Argon': '2026-11-30',
+    'Gemini 4 Carbon': '2026-11-30',
+    'Gemini 3.8 Flash': '2026-12-31',
+    'Gemini 3.7 Flash': '2026-12-31',
+    'Gemini 3.6 Flash': '2026-12-31',
+}
+
 # Snapshot date = when the source snapshots were fetched, not when this ran.
 def snapshot_date():
     meta_path = os.path.join(BASE, 'data', 'fetched_at.json')
@@ -214,7 +224,9 @@ for r in rows:
     for suffix in ('-contributor', '-go-free'):
         if base_slug.endswith(suffix):
             base_slug = base_slug[:-len(suffix)]
-    hit = console_discount(entry, base_slug)
+    expired = (r.get('go_model') in DISCOUNT_EXPIRY and
+               snapshot_date() >= DISCOUNT_EXPIRY[r.get('go_model')])
+    hit = None if expired else console_discount(entry, base_slug)
     if hit:
         ratio, source = hit
         eff = r['go_effective_cost_per_task']
