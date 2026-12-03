@@ -2639,10 +2639,10 @@
       "pricing_mode": "go-standard",
       "median_output_tokens_per_second": 113,
       "release_date": "2026-09-30",
-      "console_discount_pct": 50,
-      "console_discount_ratio": 0.5,
-      "console_discount_source": "aa",
-      "go_effective_cost_per_task_discounted": 2.353333333333333
+      "console_discount_pct": null,
+      "console_discount_ratio": null,
+      "console_discount_source": null,
+      "go_effective_cost_per_task_discounted": null
     },
     {
       "name": "Kimi K3 (Low)",
@@ -2999,10 +2999,10 @@
       "pricing_mode": "go-standard",
       "median_output_tokens_per_second": 96,
       "release_date": "2026-09-30",
-      "console_discount_pct": 50,
-      "console_discount_ratio": 0.5,
-      "console_discount_source": "aa",
-      "go_effective_cost_per_task_discounted": 2.876666666666667
+      "console_discount_pct": null,
+      "console_discount_ratio": null,
+      "console_discount_source": null,
+      "go_effective_cost_per_task_discounted": null
     },
     {
       "name": "Claude Fable 5.1 (Medium, Default Fallback)",

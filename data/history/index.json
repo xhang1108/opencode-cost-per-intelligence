@@ -56,10 +56,7 @@
       "snapshot_date": "2026-12-03",
       "build_date": "2026-12-03",
       "changes": [
-        "Gemini 4 Argon limit: 30 → 15",
-        "Hy4 flash limit: none → 100",
-        "Step 5 limit: none → 15",
-        "AA models added: amazon-ergo, tencent-hy4-flash"
+        "Gemini 4 Argon discount: 50% → none"
       ]
     }
   ]
