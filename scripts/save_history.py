@@ -145,7 +145,7 @@ def main():
     entries = [e for e in entries if (e.get('date') or e.get('snapshot_date')) != date]
     entries.append(entry)
     entries.sort(key=lambda e: e.get('date') or e.get('snapshot_date') or '')
-    with open(INDEX, 'w', encoding='utf-8') as f:
+    with open(INDEX, 'w', encoding='utf-8', newline='\n') as f:
         json.dump({'entries': entries}, f, ensure_ascii=False, indent=2)
         f.write('\n')
     print(f'history: {date} saved ({len(changes)} meaningful change(s))')
