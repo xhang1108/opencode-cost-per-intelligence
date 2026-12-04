@@ -152,6 +152,7 @@ def make_row(m, slug, used, go_name, limit, limited, source, pricing_mode, label
         'cost_source': source,
         'pricing_mode': pricing_mode,
         'median_output_tokens_per_second': m.get('median_output_tokens_per_second'),
+        'mean_output_tokens_per_second': m.get('mean_output_tokens_per_second'),
         'release_date': m.get('release_date'),
     }
 

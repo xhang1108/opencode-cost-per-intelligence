@@ -2,6 +2,10 @@
 
 Endpoint: GET /api/v2/language/models/free  (header: x-api-key)
 Free tier already exposes cost_per_task.total_cost, which is all this page needs.
+
+Performance: the legacy `performance` block returns null from 2026-12-10;
+read `performance_v3` (mean output speed) instead, falling back to the legacy
+median only while it still has data.
 """
 
 import json
@@ -38,13 +42,17 @@ def main():
         version = version or body.get('intelligence_index_version')
         for m in body.get('data') or []:
             cost = (m.get('artificial_analysis_intelligence_index_cost') or {}).get('cost_per_task') or {}
+            perf_v3 = m.get('performance_v3') or {}
+            perf_old = m.get('performance') or {}
             models.append({
                 'name': m['name'],
                 'slug': m['slug'],
                 'intelligence_index': (m.get('evaluations') or {}).get('artificial_analysis_intelligence_index'),
                 'cost_per_task': cost.get('total_cost'),
                 'pricing': m.get('pricing'),  # list price per 1M tokens; baseline for Go discounts
-                'median_output_tokens_per_second': (m.get('performance') or {}).get('median_output_tokens_per_second'),
+                'median_output_tokens_per_second': perf_v3.get('mean_output_tokens_per_second',
+                                                              perf_old.get('median_output_tokens_per_second')),
+                'mean_output_tokens_per_second': perf_v3.get('mean_output_tokens_per_second'),
                 'release_date': m.get('release_date'),
             })
         paging = body.get('pagination') or {}
