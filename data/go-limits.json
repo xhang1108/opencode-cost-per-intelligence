@@ -109,6 +109,11 @@
     "contributor": false,
     "limited_regions": false
   },
+  "MiniMax M4": {
+    "limit": 15.0,
+    "contributor": false,
+    "limited_regions": false
+  },
   "MiniMax-M3": {
     "limit": 60.0,
     "contributor": false,
