@@ -66,6 +66,16 @@
       "changes": [
         "AA models added: qwen4-35b-a3b"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "snapshot_date": "2026-12-05",
+      "build_date": "2026-12-05",
+      "changes": [
+        "GLM-5.4 limit: none → 15",
+        "MiniMax M4 limit: none → 15",
+        "AA models added: glm-5-4, minimax-m4"
+      ]
     }
   ]
 }
