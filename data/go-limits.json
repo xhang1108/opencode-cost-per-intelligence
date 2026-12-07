@@ -54,11 +54,6 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Hy3": {
-    "limit": 60.0,
-    "contributor": false,
-    "limited_regions": false
-  },
   "Hy4": {
     "limit": 60.0,
     "contributor": false,
@@ -66,11 +61,6 @@
   },
   "Hy4 flash": {
     "limit": 100.0,
-    "contributor": false,
-    "limited_regions": false
-  },
-  "Hy4 preview": {
-    "limit": 30.0,
     "contributor": false,
     "limited_regions": false
   },
