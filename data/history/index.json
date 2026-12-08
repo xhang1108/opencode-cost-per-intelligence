@@ -76,6 +76,15 @@
         "MiniMax M4 limit: none → 15",
         "AA models added: glm-5-4, minimax-m4"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "snapshot_date": "2026-12-08",
+      "build_date": "2026-12-08",
+      "changes": [
+        "Step 5 limit: 15 → 60",
+        "AA models added: glm-5-4-high, glm-5-4-low, ling-3-2-flash"
+      ]
     }
   ]
 }

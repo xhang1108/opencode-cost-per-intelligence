@@ -140,7 +140,7 @@
     "limited_regions": false
   },
   "Step 5": {
-    "limit": 15.0,
+    "limit": 60.0,
     "contributor": false,
     "limited_regions": false
   },

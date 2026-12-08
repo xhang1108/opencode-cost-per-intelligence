@@ -1,4 +1,15 @@
 {
+  "amazonergo10": {
+    "name": "Amazon Ergo 1.0",
+    "input": 1.1,
+    "output": 3.3,
+    "cache_read": 0.033,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
   "bigpickle": {
     "name": "Big Pickle",
     "input": 0.0,
