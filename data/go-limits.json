@@ -147,6 +147,6 @@
   "SubQ Savant 1.4 Free": {
     "limit": null,
     "contributor": false,
-    "limited_regions": false
+    "limited_regions": true
   }
 }

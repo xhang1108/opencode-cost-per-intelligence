@@ -85,6 +85,14 @@
         "Step 5 limit: 15 → 60",
         "AA models added: glm-5-4-high, glm-5-4-low, ling-3-2-flash"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "snapshot_date": "2026-12-10",
+      "build_date": "2026-12-09",
+      "changes": [
+        "AA models added: muse-ember-1-1, solar-mini-4-5"
+      ]
     }
   ]
 }

@@ -142,17 +142,6 @@
     "free": false,
     "label_pct": null
   },
-  "claudesonnet45200ktokens": {
-    "name": "Claude Sonnet 4.5 (≤ 200K tokens)",
-    "input": 3.0,
-    "output": 15.0,
-    "cache_read": 0.3,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": false,
-    "label_pct": null
-  },
   "claudesonnet46": {
     "name": "Claude Sonnet 4.6",
     "input": 3.0,
@@ -879,6 +868,17 @@
     "free": false,
     "label_pct": null
   },
+  "museember11free": {
+    "name": "Muse Ember 1.1 Free",
+    "input": 0.0,
+    "output": 0.0,
+    "cache_read": 0.0,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": true,
+    "label_pct": null
+  },
   "musespark12": {
     "name": "Muse Spark 1.2",
     "input": 1.25,
@@ -1002,17 +1002,6 @@
   },
   "tidepoolalphafree": {
     "name": "Tidepool Alpha Free",
-    "input": 0.0,
-    "output": 0.0,
-    "cache_read": 0.0,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": true,
-    "label_pct": null
-  },
-  "tinselalphafree": {
-    "name": "Tinsel Alpha Free",
     "input": 0.0,
     "output": 0.0,
     "cache_read": 0.0,
