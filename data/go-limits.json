@@ -109,6 +109,11 @@
     "contributor": false,
     "limited_regions": false
   },
+  "Muse Ember 1.1 Free": {
+    "limit": null,
+    "contributor": false,
+    "limited_regions": true
+  },
   "Muse Spark 1.2": {
     "limit": 60.0,
     "contributor": true,

@@ -9,6 +9,7 @@ Two official sources, in order of authority:
    names and badges, and a fallback for models the API omits. Its allowances can lag
    behind the API (a promotional allowance may be live in the API but not yet in the page),
    so every name matched in the API has its limit and flags replaced by the API values.
+    Chat models present only in the API are added under their API name.
 
 The table appends badges to model names. "Contributor" and "Limited regions" are parsed
 into flags because they change what Go actually serves: Contributor mode is a
@@ -107,6 +108,8 @@ def api_models():
             'limit': float(limit) if limit is not None else None,
             'contributor': bool(go.get('training')),
             'limited_regions': bool(go.get('limited_regions')),
+            'name': name,
+            'type': m.get('type'),
         }
         out[k] = rec
         # The Markdown parser keeps "Free"/"New" in names but strips "Contributor"
@@ -168,6 +171,24 @@ def main():
     if REQUIRED in missing:
         sys.exit(f'go api: {REQUIRED!r} missing — response format likely changed')
 
+    # API-only chat models (launched in the API before the page lists them):
+    # add under their API name. Non-chat types (decision/embedding) and
+    # contributor-alias keys that duplicate a page model are skipped.
+    added = []
+    for k in sorted(api_only):
+        arec = api[k]
+        if arec.get('type') != 'chat':
+            continue
+        disp, _flags = split_badges(arec.get('name') or '')
+        if not disp or disp in limits:
+            continue
+        limits[disp] = {
+            'limit': arec['limit'],
+            'contributor': arec['contributor'],
+            'limited_regions': arec['limited_regions'],
+        }
+        added.append(disp)
+
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(dict(sorted(limits.items())), f, ensure_ascii=False, indent=2)
 
@@ -184,6 +205,7 @@ def main():
           f'{sum(1 for v in limits.values() if v["limited_regions"])} limited regions')
     print(f'go api: {overlaid} overlaid, {len(missing)} page-only ({", ".join(missing) or "none"}), '
           f'{len(api_only)} api-only')
+    print(f'go api-only added: {", ".join(added) or "none"}')
     if changed:
         print('go api overrides: ' + ', '.join(changed))
 

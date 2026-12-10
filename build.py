@@ -66,6 +66,9 @@ GO_ALIASES = {
     'tencenthy4': ['Hy4', 'Hy4 New'],
     # AA Tencent Hy4 Flash / Go Hy4 flash — canonical tencent/hy4-flash (release 2026-11-30).
     'tencenthy4flash': ['Hy4 flash', 'Hy4 flash New'],
+    # AA Muse Ember 1.1 (Max) / Go Muse Ember 1.1 Free — canonical meta/muse-ember-1.1
+    # (AA release 2026-12-08); the "1.1 Free" suffix breaks the prefix match.
+    'museember11max': ['Muse Ember 1.1 Free'],
 }
 # Display name override: go-limits is keyed by the badge-stripped console name,
 # but the model's actual product name (as served by the API) is different.
@@ -246,9 +249,17 @@ for r in rows:
 
 rows.sort(key=lambda r: r['cost_per_intelligence_point'])
 
-# Guard: a Go model that has an AA-scored counterpart but did not land in
-# merged.json means an alias is missing (e.g. a renamed/new model). Fail the
-# build so CI turns red instead of silently dropping the model.
+# Guard: a Go model that did not land in merged.json must never be dropped
+# silently. Known cases with no AA score to chart are allowlisted below
+# (verified against aa-models.json); anything else fails the build so CI
+# turns red until it is aliased or explicitly allowlisted with a reason.
+KNOWN_NO_AA_SCORE = {
+    'Iceman Free': 'no AA entry',
+    'LongCat-2.5': 'AA has 2.0 only, unscored',
+    'Muse Spark 1.2': 'AA 1.2 entry unscored',
+    'Qwen3.7 Plus': 'AA entry unscored',
+    'SubQ Savant 1.4 Free': 'no AA entry',
+}
 go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
 # A Go model counts as captured when a merged row's go_model starts with it,
 # so renamed/badged variants (e.g. "Beam" -> "Beam Contributor") do not
@@ -263,8 +274,12 @@ scored_aa = [m for m in AA['models']
 actionable = [g for g in uncaptured
               if any(norm(g) and (norm(g) in norm(m['slug']) or norm(m['slug']) in norm(g))
                     for m in scored_aa)]
-if actionable:
-    print('ACTION REQUIRED - Go models with an AA score not captured:', ', '.join(actionable))
+# Fail on any uncaptured model not allowlisted above, and on an allowlisted
+# model that has since gained a slug-detectable AA score (needs an alias now).
+unknown = [g for g in uncaptured if g not in KNOWN_NO_AA_SCORE]
+alert = sorted(set(unknown) | {g for g in actionable if g in KNOWN_NO_AA_SCORE})
+if alert:
+    print('ACTION REQUIRED - uncaptured Go models need an alias or a KNOWN_NO_AA_SCORE entry:', ', '.join(alert))
     raise SystemExit(1)
 
 with open(os.path.join(BASE,'data','merged.json'),'w',encoding='utf-8') as f:
