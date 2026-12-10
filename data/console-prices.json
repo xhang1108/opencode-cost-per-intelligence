@@ -219,8 +219,8 @@
     "free": false,
     "label_pct": null
   },
-  "flint40bfree": {
-    "name": "Flint 40B Free",
+  "flint11free": {
+    "name": "Flint 1.1 Free",
     "input": 0.0,
     "output": 0.0,
     "cache_read": 0.0,
@@ -703,6 +703,28 @@
     "free": false,
     "label_pct": null
   },
+  "grokimaginevideo15": {
+    "name": "Grok Imagine Video 1.5",
+    "input": 0.08,
+    "output": 0.14,
+    "cache_read": 0.25,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
+  "grokimaginevideo15lite": {
+    "name": "Grok Imagine Video 1.5 Lite",
+    "input": 0.02,
+    "output": 0.03,
+    "cache_read": 0.14,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
   "hy4flashfree": {
     "name": "Hy4 flash Free",
     "input": 0.0,
@@ -972,6 +994,17 @@
     "input": 2.0,
     "output": 6.0,
     "cache_read": 0.25,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
+  "qwen38omniflash": {
+    "name": "Qwen3.8 Omni Flash",
+    "input": 0.113,
+    "output": 0.382,
+    "cache_read": 0.014,
     "list_input": null,
     "list_output": null,
     "list_cache_read": null,

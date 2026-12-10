@@ -94,6 +94,14 @@
         "AA models added: muse-ember-1-1, solar-mini-4-5",
         "Go models added: Muse Ember 1.1 Free"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "snapshot_date": "2026-12-11",
+      "build_date": "2026-12-10",
+      "changes": [
+        "AA models added: minimax-m4-high, minimax-m4-low, minimax-m4-medium, minimax-m4-xhigh"
+      ]
     }
   ]
 }
