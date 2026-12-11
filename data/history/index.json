@@ -102,6 +102,14 @@
       "changes": [
         "AA models added: minimax-m4-high, minimax-m4-low, minimax-m4-medium, minimax-m4-xhigh"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "snapshot_date": "2026-12-12",
+      "build_date": "2026-12-11",
+      "changes": [
+        "AA models added: gpt-6-3-astra, gpt-6-3-astra-high, gpt-6-3-astra-low, gpt-6-3-astra-medium, gpt-6-3-astra-persistent, gpt-6-3-astra-xhigh, qwen4-35b-a3b-high, qwen4-35b-a3b-low, qwen4-35b-a3b-non-reasoning"
+      ]
     }
   ]
 }

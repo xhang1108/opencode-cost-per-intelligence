@@ -57,8 +57,8 @@
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 143,
-      "mean_output_tokens_per_second": 143,
+      "median_output_tokens_per_second": 134,
+      "mean_output_tokens_per_second": 134,
       "release_date": "2026-11-07"
     },
     {
@@ -72,8 +72,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 339,
-      "mean_output_tokens_per_second": 339,
+      "median_output_tokens_per_second": 338,
+      "mean_output_tokens_per_second": 338,
       "release_date": "2026-12-01"
     },
     {
@@ -192,8 +192,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 754,
-      "mean_output_tokens_per_second": 754,
+      "median_output_tokens_per_second": 751,
+      "mean_output_tokens_per_second": 751,
       "release_date": "2026-07-24"
     },
     {
@@ -387,8 +387,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 90,
-      "mean_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": 99,
+      "mean_output_tokens_per_second": 99,
       "release_date": "2025-10-15"
     },
     {
@@ -402,8 +402,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 91,
-      "mean_output_tokens_per_second": 91,
+      "median_output_tokens_per_second": 99,
+      "mean_output_tokens_per_second": 99,
       "release_date": "2025-10-15"
     },
     {
@@ -417,8 +417,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": 3.75
       },
-      "median_output_tokens_per_second": 71,
-      "mean_output_tokens_per_second": 71,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2025-09-29"
     },
     {
@@ -432,8 +432,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": 3.75
       },
-      "median_output_tokens_per_second": 70,
-      "mean_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": 85,
+      "mean_output_tokens_per_second": 85,
       "release_date": "2025-09-29"
     },
     {
@@ -537,8 +537,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": 12.5
       },
-      "median_output_tokens_per_second": 82,
-      "mean_output_tokens_per_second": 82,
+      "median_output_tokens_per_second": 83,
+      "mean_output_tokens_per_second": 83,
       "release_date": "2026-09-01"
     },
     {
@@ -552,8 +552,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": 12.5
       },
-      "median_output_tokens_per_second": 81,
-      "mean_output_tokens_per_second": 81,
+      "median_output_tokens_per_second": 83,
+      "mean_output_tokens_per_second": 83,
       "release_date": "2026-09-01"
     },
     {
@@ -582,8 +582,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": 12.5
       },
-      "median_output_tokens_per_second": 83,
-      "mean_output_tokens_per_second": 83,
+      "median_output_tokens_per_second": 84,
+      "mean_output_tokens_per_second": 84,
       "release_date": "2026-09-01"
     },
     {
@@ -597,8 +597,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 110,
-      "mean_output_tokens_per_second": 110,
+      "median_output_tokens_per_second": 109,
+      "mean_output_tokens_per_second": 109,
       "release_date": "2026-11-09"
     },
     {
@@ -612,8 +612,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 108,
-      "mean_output_tokens_per_second": 108,
+      "median_output_tokens_per_second": 106,
+      "mean_output_tokens_per_second": 106,
       "release_date": "2026-11-09"
     },
     {
@@ -627,8 +627,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 109,
-      "mean_output_tokens_per_second": 109,
+      "median_output_tokens_per_second": 107,
+      "mean_output_tokens_per_second": 107,
       "release_date": "2026-11-09"
     },
     {
@@ -642,8 +642,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 109,
-      "mean_output_tokens_per_second": 109,
+      "median_output_tokens_per_second": 106,
+      "mean_output_tokens_per_second": 106,
       "release_date": "2026-11-09"
     },
     {
@@ -657,30 +657,30 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 110,
-      "mean_output_tokens_per_second": 110,
+      "median_output_tokens_per_second": 109,
+      "mean_output_tokens_per_second": 109,
       "release_date": "2026-11-09"
     },
     {
       "name": "Claude Haiku 5.5 (Max)",
       "slug": "claude-haiku-5-5",
       "intelligence_index": 37,
-      "cost_per_task": 0.41,
+      "cost_per_task": 1.87,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": 0.13
       },
-      "median_output_tokens_per_second": 257,
-      "mean_output_tokens_per_second": 257,
+      "median_output_tokens_per_second": 256,
+      "mean_output_tokens_per_second": 256,
       "release_date": "2026-10-07"
     },
     {
       "name": "Claude Haiku 5.5 (High)",
       "slug": "claude-haiku-5-5-high",
       "intelligence_index": 30,
-      "cost_per_task": 0.16,
+      "cost_per_task": 0.66,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
@@ -695,7 +695,7 @@
       "name": "Claude Haiku 5.5 (Low)",
       "slug": "claude-haiku-5-5-low",
       "intelligence_index": 19,
-      "cost_per_task": 0.0438,
+      "cost_per_task": 0.12,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
@@ -710,7 +710,7 @@
       "name": "Claude Haiku 5.5 (Medium)",
       "slug": "claude-haiku-5-5-medium",
       "intelligence_index": 25,
-      "cost_per_task": 0.0918,
+      "cost_per_task": 0.34,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
@@ -725,15 +725,15 @@
       "name": "Claude Haiku 5.5 (Xhigh)",
       "slug": "claude-haiku-5-5-xhigh",
       "intelligence_index": 35,
-      "cost_per_task": 0.25,
+      "cost_per_task": 1.09,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": 0.13
       },
-      "median_output_tokens_per_second": 234,
-      "mean_output_tokens_per_second": 234,
+      "median_output_tokens_per_second": 233,
+      "mean_output_tokens_per_second": 233,
       "release_date": "2026-10-07"
     },
     {
@@ -762,8 +762,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 64,
+      "mean_output_tokens_per_second": 64,
       "release_date": "2025-11-24"
     },
     {
@@ -777,8 +777,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 56,
-      "mean_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": 58,
+      "mean_output_tokens_per_second": 58,
       "release_date": "2025-11-24"
     },
     {
@@ -792,8 +792,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 50,
-      "mean_output_tokens_per_second": 50,
+      "median_output_tokens_per_second": 51,
+      "mean_output_tokens_per_second": 51,
       "release_date": "2026-02-05"
     },
     {
@@ -807,8 +807,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 51,
-      "mean_output_tokens_per_second": 51,
+      "median_output_tokens_per_second": 52,
+      "mean_output_tokens_per_second": 52,
       "release_date": "2026-02-05"
     },
     {
@@ -822,8 +822,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 81,
-      "mean_output_tokens_per_second": 81,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2026-04-16"
     },
     {
@@ -867,8 +867,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 74,
+      "mean_output_tokens_per_second": 74,
       "release_date": "2026-07-24"
     },
     {
@@ -882,8 +882,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 5
       },
-      "median_output_tokens_per_second": 118,
-      "mean_output_tokens_per_second": 118,
+      "median_output_tokens_per_second": 117,
+      "mean_output_tokens_per_second": 117,
       "release_date": "2026-09-22"
     },
     {
@@ -897,8 +897,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 5
       },
-      "median_output_tokens_per_second": 111,
-      "mean_output_tokens_per_second": 111,
+      "median_output_tokens_per_second": 109,
+      "mean_output_tokens_per_second": 109,
       "release_date": "2026-09-22"
     },
     {
@@ -912,8 +912,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 5
       },
-      "median_output_tokens_per_second": 109,
-      "mean_output_tokens_per_second": 109,
+      "median_output_tokens_per_second": 108,
+      "mean_output_tokens_per_second": 108,
       "release_date": "2026-09-22"
     },
     {
@@ -927,8 +927,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 5
       },
-      "median_output_tokens_per_second": 110,
-      "mean_output_tokens_per_second": 110,
+      "median_output_tokens_per_second": 109,
+      "mean_output_tokens_per_second": 109,
       "release_date": "2026-09-22"
     },
     {
@@ -942,8 +942,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 5
       },
-      "median_output_tokens_per_second": 112,
-      "mean_output_tokens_per_second": 112,
+      "median_output_tokens_per_second": 111,
+      "mean_output_tokens_per_second": 111,
       "release_date": "2026-09-22"
     },
     {
@@ -972,8 +972,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 77,
+      "mean_output_tokens_per_second": 77,
       "release_date": "2026-07-24"
     },
     {
@@ -987,8 +987,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 77,
+      "mean_output_tokens_per_second": 77,
       "release_date": "2026-07-24"
     },
     {
@@ -1032,8 +1032,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": 3.75
       },
-      "median_output_tokens_per_second": 57,
-      "mean_output_tokens_per_second": 57,
+      "median_output_tokens_per_second": 56,
+      "mean_output_tokens_per_second": 56,
       "release_date": "2026-02-17"
     },
     {
@@ -1047,8 +1047,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": 3.75
       },
-      "median_output_tokens_per_second": 54,
-      "mean_output_tokens_per_second": 54,
+      "median_output_tokens_per_second": 55,
+      "mean_output_tokens_per_second": 55,
       "release_date": "2026-02-17"
     },
     {
@@ -1062,8 +1062,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 97,
-      "mean_output_tokens_per_second": 97,
+      "median_output_tokens_per_second": 98,
+      "mean_output_tokens_per_second": 98,
       "release_date": "2026-06-30"
     },
     {
@@ -1077,8 +1077,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 142,
-      "mean_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": 146,
+      "mean_output_tokens_per_second": 146,
       "release_date": "2026-09-28"
     },
     {
@@ -1107,8 +1107,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 139,
-      "mean_output_tokens_per_second": 139,
+      "median_output_tokens_per_second": 136,
+      "mean_output_tokens_per_second": 136,
       "release_date": "2026-09-28"
     },
     {
@@ -1137,8 +1137,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 139,
-      "mean_output_tokens_per_second": 139,
+      "median_output_tokens_per_second": 140,
+      "mean_output_tokens_per_second": 140,
       "release_date": "2026-09-28"
     },
     {
@@ -1152,8 +1152,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-06-30"
     },
     {
@@ -1167,8 +1167,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 92,
-      "mean_output_tokens_per_second": 92,
+      "median_output_tokens_per_second": 97,
+      "mean_output_tokens_per_second": 97,
       "release_date": "2026-06-30"
     },
     {
@@ -1182,8 +1182,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-06-30"
     },
     {
@@ -1197,8 +1197,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 98,
+      "mean_output_tokens_per_second": 98,
       "release_date": "2026-06-30"
     },
     {
@@ -1212,8 +1212,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 97,
+      "mean_output_tokens_per_second": 97,
       "release_date": "2026-06-30"
     },
     {
@@ -1257,8 +1257,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 153,
-      "mean_output_tokens_per_second": 153,
+      "median_output_tokens_per_second": 156,
+      "mean_output_tokens_per_second": 156,
       "release_date": "2026-05-20"
     },
     {
@@ -1407,8 +1407,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 135,
-      "mean_output_tokens_per_second": 135,
+      "median_output_tokens_per_second": 133,
+      "mean_output_tokens_per_second": 133,
       "release_date": "2025-01-20"
     },
     {
@@ -1557,8 +1557,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 27,
-      "mean_output_tokens_per_second": 27,
+      "median_output_tokens_per_second": 29,
+      "mean_output_tokens_per_second": 29,
       "release_date": "2024-12-26"
     },
     {
@@ -1587,8 +1587,8 @@
         "price_1m_cache_hit_tokens": 0.38,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 85,
-      "mean_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": 88,
+      "mean_output_tokens_per_second": 88,
       "release_date": "2025-08-21"
     },
     {
@@ -1602,8 +1602,8 @@
         "price_1m_cache_hit_tokens": 0.36,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 107,
-      "mean_output_tokens_per_second": 107,
+      "median_output_tokens_per_second": 93,
+      "mean_output_tokens_per_second": 93,
       "release_date": "2025-08-21"
     },
     {
@@ -1647,8 +1647,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 34,
-      "mean_output_tokens_per_second": 34,
+      "median_output_tokens_per_second": 30,
+      "mean_output_tokens_per_second": 30,
       "release_date": "2025-12-01"
     },
     {
@@ -1677,8 +1677,8 @@
         "price_1m_cache_hit_tokens": 0.014,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 32,
-      "mean_output_tokens_per_second": 32,
+      "median_output_tokens_per_second": 30,
+      "mean_output_tokens_per_second": 30,
       "release_date": "2025-12-01"
     },
     {
@@ -1722,8 +1722,8 @@
         "price_1m_cache_hit_tokens": 0.006,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 240,
-      "mean_output_tokens_per_second": 240,
+      "median_output_tokens_per_second": 230,
+      "mean_output_tokens_per_second": 230,
       "release_date": "2026-09-10"
     },
     {
@@ -1737,8 +1737,8 @@
         "price_1m_cache_hit_tokens": 0.006,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 209,
-      "mean_output_tokens_per_second": 209,
+      "median_output_tokens_per_second": 210,
+      "mean_output_tokens_per_second": 210,
       "release_date": "2026-10-17"
     },
     {
@@ -1752,8 +1752,8 @@
         "price_1m_cache_hit_tokens": 0.006,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 220,
-      "mean_output_tokens_per_second": 220,
+      "median_output_tokens_per_second": 209,
+      "mean_output_tokens_per_second": 209,
       "release_date": "2026-10-17"
     },
     {
@@ -1767,8 +1767,8 @@
         "price_1m_cache_hit_tokens": 0.006,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 200,
-      "mean_output_tokens_per_second": 200,
+      "median_output_tokens_per_second": 198,
+      "mean_output_tokens_per_second": 198,
       "release_date": "2026-10-17"
     },
     {
@@ -1782,8 +1782,8 @@
         "price_1m_cache_hit_tokens": 0.0065,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 231,
-      "mean_output_tokens_per_second": 231,
+      "median_output_tokens_per_second": 240,
+      "mean_output_tokens_per_second": 240,
       "release_date": "2026-09-10"
     },
     {
@@ -1797,8 +1797,8 @@
         "price_1m_cache_hit_tokens": 0.028,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 159,
-      "mean_output_tokens_per_second": 159,
+      "median_output_tokens_per_second": 145,
+      "mean_output_tokens_per_second": 145,
       "release_date": "2026-07-31"
     },
     {
@@ -1812,8 +1812,8 @@
         "price_1m_cache_hit_tokens": 0.0235,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 143,
-      "mean_output_tokens_per_second": 143,
+      "median_output_tokens_per_second": 150,
+      "mean_output_tokens_per_second": 150,
       "release_date": "2026-04-24"
     },
     {
@@ -1857,8 +1857,8 @@
         "price_1m_cache_hit_tokens": 0.014,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 178,
-      "mean_output_tokens_per_second": 178,
+      "median_output_tokens_per_second": 181,
+      "mean_output_tokens_per_second": 181,
       "release_date": "2026-08-21"
     },
     {
@@ -1872,8 +1872,8 @@
         "price_1m_cache_hit_tokens": 0.044,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 93,
-      "mean_output_tokens_per_second": 93,
+      "median_output_tokens_per_second": 86,
+      "mean_output_tokens_per_second": 86,
       "release_date": "2026-08-13"
     },
     {
@@ -1917,8 +1917,8 @@
         "price_1m_cache_hit_tokens": 0.14,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 142,
-      "mean_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": 143,
+      "mean_output_tokens_per_second": 143,
       "release_date": "2026-04-24"
     },
     {
@@ -1932,8 +1932,8 @@
         "price_1m_cache_hit_tokens": 0.044,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 85,
-      "mean_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2026-08-13"
     },
     {
@@ -1947,8 +1947,8 @@
         "price_1m_cache_hit_tokens": 0.044,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 91,
-      "mean_output_tokens_per_second": 91,
+      "median_output_tokens_per_second": 84,
+      "mean_output_tokens_per_second": 84,
       "release_date": "2026-08-13"
     },
     {
@@ -2097,8 +2097,8 @@
         "price_1m_cache_hit_tokens": 0.028,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 172,
-      "mean_output_tokens_per_second": 172,
+      "median_output_tokens_per_second": 169,
+      "mean_output_tokens_per_second": 169,
       "release_date": "2026-11-23"
     },
     {
@@ -2457,8 +2457,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 277,
-      "mean_output_tokens_per_second": 277,
+      "median_output_tokens_per_second": 292,
+      "mean_output_tokens_per_second": 292,
       "release_date": "2025-05-20"
     },
     {
@@ -2487,8 +2487,8 @@
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 309,
-      "mean_output_tokens_per_second": 309,
+      "median_output_tokens_per_second": 303,
+      "mean_output_tokens_per_second": 303,
       "release_date": "2025-06-17"
     },
     {
@@ -2532,8 +2532,8 @@
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 351,
-      "mean_output_tokens_per_second": 351,
+      "median_output_tokens_per_second": 349,
+      "mean_output_tokens_per_second": 349,
       "release_date": "2025-06-17"
     },
     {
@@ -2577,8 +2577,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 323,
-      "mean_output_tokens_per_second": 323,
+      "median_output_tokens_per_second": 328,
+      "mean_output_tokens_per_second": 328,
       "release_date": "2025-05-20"
     },
     {
@@ -2607,8 +2607,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 111,
-      "mean_output_tokens_per_second": 111,
+      "median_output_tokens_per_second": 112,
+      "mean_output_tokens_per_second": 112,
       "release_date": "2025-06-05"
     },
     {
@@ -2652,8 +2652,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 313,
-      "mean_output_tokens_per_second": 313,
+      "median_output_tokens_per_second": 311,
+      "mean_output_tokens_per_second": 311,
       "release_date": "2026-03-03"
     },
     {
@@ -2667,8 +2667,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 119,
-      "mean_output_tokens_per_second": 119,
+      "median_output_tokens_per_second": 124,
+      "mean_output_tokens_per_second": 124,
       "release_date": "2026-02-19"
     },
     {
@@ -2682,8 +2682,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 188,
-      "mean_output_tokens_per_second": 188,
+      "median_output_tokens_per_second": 176,
+      "mean_output_tokens_per_second": 176,
       "release_date": "2026-05-19"
     },
     {
@@ -2697,8 +2697,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 330,
-      "mean_output_tokens_per_second": 330,
+      "median_output_tokens_per_second": 326,
+      "mean_output_tokens_per_second": 326,
       "release_date": "2026-07-21"
     },
     {
@@ -2712,8 +2712,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 168,
-      "mean_output_tokens_per_second": 168,
+      "median_output_tokens_per_second": 177,
+      "mean_output_tokens_per_second": 177,
       "release_date": "2026-05-19"
     },
     {
@@ -2727,8 +2727,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 142,
-      "mean_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": 148,
+      "mean_output_tokens_per_second": 148,
       "release_date": "2026-05-19"
     },
     {
@@ -2742,8 +2742,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 189,
-      "mean_output_tokens_per_second": 189,
+      "median_output_tokens_per_second": 177,
+      "mean_output_tokens_per_second": 177,
       "release_date": "2026-07-21"
     },
     {
@@ -2802,8 +2802,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": 0.75
       },
-      "median_output_tokens_per_second": 114,
-      "mean_output_tokens_per_second": 114,
+      "median_output_tokens_per_second": 111,
+      "mean_output_tokens_per_second": 111,
       "release_date": "2026-09-02"
     },
     {
@@ -2817,8 +2817,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": 0.75
       },
-      "median_output_tokens_per_second": 101,
-      "mean_output_tokens_per_second": 101,
+      "median_output_tokens_per_second": 104,
+      "mean_output_tokens_per_second": 104,
       "release_date": "2026-09-02"
     },
     {
@@ -2832,8 +2832,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": 0.75
       },
-      "median_output_tokens_per_second": 104,
-      "mean_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": 110,
+      "mean_output_tokens_per_second": 110,
       "release_date": "2026-09-02"
     },
     {
@@ -2862,8 +2862,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 172,
-      "mean_output_tokens_per_second": 172,
+      "median_output_tokens_per_second": 170,
+      "mean_output_tokens_per_second": 170,
       "release_date": "2025-12-17"
     },
     {
@@ -2952,8 +2952,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 4
       },
-      "median_output_tokens_per_second": 73,
-      "mean_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": 77,
+      "mean_output_tokens_per_second": 77,
       "release_date": "2026-10-28"
     },
     {
@@ -2967,8 +2967,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 4
       },
-      "median_output_tokens_per_second": 65,
-      "mean_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": 68,
+      "mean_output_tokens_per_second": 68,
       "release_date": "2026-10-28"
     },
     {
@@ -2982,8 +2982,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 4
       },
-      "median_output_tokens_per_second": 69,
-      "mean_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": 73,
+      "mean_output_tokens_per_second": 73,
       "release_date": "2026-10-28"
     },
     {
@@ -2997,8 +2997,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 184,
-      "mean_output_tokens_per_second": 184,
+      "median_output_tokens_per_second": 185,
+      "mean_output_tokens_per_second": 185,
       "release_date": "2026-11-12"
     },
     {
@@ -3012,8 +3012,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 178,
-      "mean_output_tokens_per_second": 178,
+      "median_output_tokens_per_second": 182,
+      "mean_output_tokens_per_second": 182,
       "release_date": "2026-11-12"
     },
     {
@@ -3027,8 +3027,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 175,
-      "mean_output_tokens_per_second": 175,
+      "median_output_tokens_per_second": 177,
+      "mean_output_tokens_per_second": 177,
       "release_date": "2026-11-12"
     },
     {
@@ -3042,8 +3042,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 178,
-      "mean_output_tokens_per_second": 178,
+      "median_output_tokens_per_second": 183,
+      "mean_output_tokens_per_second": 183,
       "release_date": "2026-11-12"
     },
     {
@@ -3057,8 +3057,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": 3
       },
-      "median_output_tokens_per_second": 106,
-      "mean_output_tokens_per_second": 106,
+      "median_output_tokens_per_second": 104,
+      "mean_output_tokens_per_second": 104,
       "release_date": "2026-11-18"
     },
     {
@@ -3072,8 +3072,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": 3
       },
-      "median_output_tokens_per_second": 106,
-      "mean_output_tokens_per_second": 106,
+      "median_output_tokens_per_second": 112,
+      "mean_output_tokens_per_second": 112,
       "release_date": "2026-11-18"
     },
     {
@@ -3087,8 +3087,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": 3
       },
-      "median_output_tokens_per_second": 106,
-      "mean_output_tokens_per_second": 106,
+      "median_output_tokens_per_second": 110,
+      "mean_output_tokens_per_second": 110,
       "release_date": "2026-11-18"
     },
     {
@@ -3102,8 +3102,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": 3
       },
-      "median_output_tokens_per_second": 108,
-      "mean_output_tokens_per_second": 108,
+      "median_output_tokens_per_second": 114,
+      "mean_output_tokens_per_second": 114,
       "release_date": "2026-11-18"
     },
     {
@@ -3117,8 +3117,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 80,
-      "mean_output_tokens_per_second": 80,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2025-03-12"
     },
     {
@@ -3162,8 +3162,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 37,
-      "mean_output_tokens_per_second": 37,
+      "median_output_tokens_per_second": 34,
+      "mean_output_tokens_per_second": 34,
       "release_date": "2025-03-12"
     },
     {
@@ -3177,8 +3177,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 91,
-      "mean_output_tokens_per_second": 91,
+      "median_output_tokens_per_second": 79,
+      "mean_output_tokens_per_second": 79,
       "release_date": "2025-03-12"
     },
     {
@@ -3267,8 +3267,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 118,
-      "mean_output_tokens_per_second": 118,
+      "median_output_tokens_per_second": 111,
+      "mean_output_tokens_per_second": 111,
       "release_date": "2026-04-02"
     },
     {
@@ -3282,8 +3282,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 90,
+      "mean_output_tokens_per_second": 90,
       "release_date": "2026-04-02"
     },
     {
@@ -3297,8 +3297,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 30,
-      "mean_output_tokens_per_second": 30,
+      "median_output_tokens_per_second": 24,
+      "mean_output_tokens_per_second": 24,
       "release_date": "2026-04-02"
     },
     {
@@ -3312,8 +3312,8 @@
         "price_1m_cache_hit_tokens": 0.14,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 60,
-      "mean_output_tokens_per_second": 60,
+      "median_output_tokens_per_second": 65,
+      "mean_output_tokens_per_second": 65,
       "release_date": "2026-04-02"
     },
     {
@@ -3387,8 +3387,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 64,
+      "mean_output_tokens_per_second": 64,
       "release_date": "2025-07-28"
     },
     {
@@ -3432,8 +3432,8 @@
         "price_1m_cache_hit_tokens": 0.35,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 40,
-      "mean_output_tokens_per_second": 40,
+      "median_output_tokens_per_second": 29,
+      "mean_output_tokens_per_second": 29,
       "release_date": "2025-09-30"
     },
     {
@@ -3447,8 +3447,8 @@
         "price_1m_cache_hit_tokens": 0.11,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 37,
-      "mean_output_tokens_per_second": 37,
+      "median_output_tokens_per_second": 40,
+      "mean_output_tokens_per_second": 40,
       "release_date": "2025-09-30"
     },
     {
@@ -3492,8 +3492,8 @@
         "price_1m_cache_hit_tokens": 0.28,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 78,
-      "mean_output_tokens_per_second": 78,
+      "median_output_tokens_per_second": 76,
+      "mean_output_tokens_per_second": 76,
       "release_date": "2025-12-22"
     },
     {
@@ -3507,8 +3507,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 90,
-      "mean_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-01-19"
     },
     {
@@ -3522,8 +3522,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 91,
+      "mean_output_tokens_per_second": 91,
       "release_date": "2026-01-19"
     },
     {
@@ -3537,8 +3537,8 @@
         "price_1m_cache_hit_tokens": 0.28,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 72,
-      "mean_output_tokens_per_second": 72,
+      "median_output_tokens_per_second": 71,
+      "mean_output_tokens_per_second": 71,
       "release_date": "2025-12-22"
     },
     {
@@ -3567,8 +3567,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 81,
-      "mean_output_tokens_per_second": 81,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2026-02-11"
     },
     {
@@ -3582,8 +3582,8 @@
         "price_1m_cache_hit_tokens": 0.26,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 77,
-      "mean_output_tokens_per_second": 77,
+      "median_output_tokens_per_second": 79,
+      "mean_output_tokens_per_second": 79,
       "release_date": "2026-04-07"
     },
     {
@@ -3597,8 +3597,8 @@
         "price_1m_cache_hit_tokens": 0.43,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 66,
-      "mean_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": 70,
+      "mean_output_tokens_per_second": 70,
       "release_date": "2026-04-07"
     },
     {
@@ -3612,8 +3612,8 @@
         "price_1m_cache_hit_tokens": 0.26,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 60,
+      "mean_output_tokens_per_second": 60,
       "release_date": "2026-06-16"
     },
     {
@@ -3627,8 +3627,8 @@
         "price_1m_cache_hit_tokens": 0.23,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 150,
-      "mean_output_tokens_per_second": 150,
+      "median_output_tokens_per_second": 138,
+      "mean_output_tokens_per_second": 138,
       "release_date": "2026-06-16"
     },
     {
@@ -3642,8 +3642,8 @@
         "price_1m_cache_hit_tokens": 0.26,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 84,
-      "mean_output_tokens_per_second": 84,
+      "median_output_tokens_per_second": 85,
+      "mean_output_tokens_per_second": 85,
       "release_date": "2026-08-18"
     },
     {
@@ -3657,8 +3657,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 59,
-      "mean_output_tokens_per_second": 59,
+      "median_output_tokens_per_second": 57,
+      "mean_output_tokens_per_second": 57,
       "release_date": "2026-08-26"
     },
     {
@@ -3687,8 +3687,8 @@
         "price_1m_cache_hit_tokens": 0.26,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 91,
+      "mean_output_tokens_per_second": 91,
       "release_date": "2026-12-02"
     },
     {
@@ -3702,8 +3702,8 @@
         "price_1m_cache_hit_tokens": 0.26,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 87,
-      "mean_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": 88,
+      "mean_output_tokens_per_second": 88,
       "release_date": "2026-12-02"
     },
     {
@@ -3732,8 +3732,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 64,
-      "mean_output_tokens_per_second": 64,
+      "median_output_tokens_per_second": 72,
+      "mean_output_tokens_per_second": 72,
       "release_date": "2026-02-11"
     },
     {
@@ -3822,8 +3822,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 96,
-      "mean_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": 103,
+      "mean_output_tokens_per_second": 103,
       "release_date": "2025-04-14"
     },
     {
@@ -3852,8 +3852,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 182,
-      "mean_output_tokens_per_second": 182,
+      "median_output_tokens_per_second": 174,
+      "mean_output_tokens_per_second": 174,
       "release_date": "2025-04-14"
     },
     {
@@ -3882,8 +3882,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 92,
-      "mean_output_tokens_per_second": 92,
+      "median_output_tokens_per_second": 91,
+      "mean_output_tokens_per_second": 91,
       "release_date": "2023-11-06"
     },
     {
@@ -3897,8 +3897,8 @@
         "price_1m_cache_hit_tokens": 1.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 116,
-      "mean_output_tokens_per_second": 116,
+      "median_output_tokens_per_second": 114,
+      "mean_output_tokens_per_second": 114,
       "release_date": "2024-11-20"
     },
     {
@@ -3912,8 +3912,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 84,
-      "mean_output_tokens_per_second": 84,
+      "median_output_tokens_per_second": 88,
+      "mean_output_tokens_per_second": 88,
       "release_date": "2024-05-13"
     },
     {
@@ -3927,8 +3927,8 @@
         "price_1m_cache_hit_tokens": 1.25,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 79,
-      "mean_output_tokens_per_second": 79,
+      "median_output_tokens_per_second": 72,
+      "mean_output_tokens_per_second": 72,
       "release_date": "2024-08-06"
     },
     {
@@ -4017,8 +4017,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 101,
+      "mean_output_tokens_per_second": 101,
       "release_date": "2025-08-07"
     },
     {
@@ -4032,8 +4032,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 83,
-      "mean_output_tokens_per_second": 83,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2025-11-13"
     },
     {
@@ -4047,8 +4047,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 106,
-      "mean_output_tokens_per_second": 106,
+      "median_output_tokens_per_second": 103,
+      "mean_output_tokens_per_second": 103,
       "release_date": "2025-11-13"
     },
     {
@@ -4062,8 +4062,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 132,
-      "mean_output_tokens_per_second": 132,
+      "median_output_tokens_per_second": 139,
+      "mean_output_tokens_per_second": 139,
       "release_date": "2025-11-13"
     },
     {
@@ -4077,8 +4077,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 84,
-      "mean_output_tokens_per_second": 84,
+      "median_output_tokens_per_second": 79,
+      "mean_output_tokens_per_second": 79,
       "release_date": "2025-11-13"
     },
     {
@@ -4092,8 +4092,8 @@
         "price_1m_cache_hit_tokens": 0.17,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 78,
-      "mean_output_tokens_per_second": 78,
+      "median_output_tokens_per_second": 75,
+      "mean_output_tokens_per_second": 75,
       "release_date": "2025-12-11"
     },
     {
@@ -4107,8 +4107,8 @@
         "price_1m_cache_hit_tokens": 0.17,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 76,
-      "mean_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": 75,
+      "mean_output_tokens_per_second": 75,
       "release_date": "2025-12-11"
     },
     {
@@ -4137,8 +4137,8 @@
         "price_1m_cache_hit_tokens": 0.17,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 62,
-      "mean_output_tokens_per_second": 62,
+      "median_output_tokens_per_second": 56,
+      "mean_output_tokens_per_second": 56,
       "release_date": "2025-12-11"
     },
     {
@@ -4152,8 +4152,8 @@
         "price_1m_cache_hit_tokens": 0.17,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 74,
-      "mean_output_tokens_per_second": 74,
+      "median_output_tokens_per_second": 67,
+      "mean_output_tokens_per_second": 67,
       "release_date": "2026-02-05"
     },
     {
@@ -4167,8 +4167,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 76,
-      "mean_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": 73,
+      "mean_output_tokens_per_second": 73,
       "release_date": "2026-03-05"
     },
     {
@@ -4182,8 +4182,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 73,
-      "mean_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": 67,
+      "mean_output_tokens_per_second": 67,
       "release_date": "2026-03-05"
     },
     {
@@ -4197,8 +4197,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 173,
-      "mean_output_tokens_per_second": 173,
+      "median_output_tokens_per_second": 160,
+      "mean_output_tokens_per_second": 160,
       "release_date": "2026-03-17"
     },
     {
@@ -4212,8 +4212,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 140,
-      "mean_output_tokens_per_second": 140,
+      "median_output_tokens_per_second": 151,
+      "mean_output_tokens_per_second": 151,
       "release_date": "2026-03-17"
     },
     {
@@ -4227,8 +4227,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 139,
-      "mean_output_tokens_per_second": 139,
+      "median_output_tokens_per_second": 134,
+      "mean_output_tokens_per_second": 134,
       "release_date": "2026-03-17"
     },
     {
@@ -4242,8 +4242,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 152,
-      "mean_output_tokens_per_second": 152,
+      "median_output_tokens_per_second": 153,
+      "mean_output_tokens_per_second": 153,
       "release_date": "2026-03-17"
     },
     {
@@ -4257,8 +4257,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 131,
-      "mean_output_tokens_per_second": 131,
+      "median_output_tokens_per_second": 130,
+      "mean_output_tokens_per_second": 130,
       "release_date": "2026-03-17"
     },
     {
@@ -4272,8 +4272,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 119,
-      "mean_output_tokens_per_second": 119,
+      "median_output_tokens_per_second": 120,
+      "mean_output_tokens_per_second": 120,
       "release_date": "2026-03-17"
     },
     {
@@ -4317,8 +4317,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 68,
-      "mean_output_tokens_per_second": 68,
+      "median_output_tokens_per_second": 66,
+      "mean_output_tokens_per_second": 66,
       "release_date": "2026-04-23"
     },
     {
@@ -4332,8 +4332,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 69,
-      "mean_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": 68,
+      "mean_output_tokens_per_second": 68,
       "release_date": "2026-04-23"
     },
     {
@@ -4362,8 +4362,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 142,
-      "mean_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": 138,
+      "mean_output_tokens_per_second": 138,
       "release_date": "2026-06-25"
     },
     {
@@ -4377,8 +4377,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 67,
-      "mean_output_tokens_per_second": 67,
+      "median_output_tokens_per_second": 68,
+      "mean_output_tokens_per_second": 68,
       "release_date": "2026-04-23"
     },
     {
@@ -4392,8 +4392,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 73,
-      "mean_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": 72,
+      "mean_output_tokens_per_second": 72,
       "release_date": "2026-04-23"
     },
     {
@@ -4407,8 +4407,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 65,
-      "mean_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": 68,
+      "mean_output_tokens_per_second": 68,
       "release_date": "2026-04-23"
     },
     {
@@ -4430,15 +4430,15 @@
       "name": "GPT-5.6 Luna (Max)",
       "slug": "gpt-5-6-luna",
       "intelligence_index": 24,
-      "cost_per_task": 0.33,
+      "cost_per_task": 0.34,
       "pricing": {
         "price_1m_input_tokens": 0.2,
         "price_1m_output_tokens": 1.2,
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": 0.25
       },
-      "median_output_tokens_per_second": 109,
-      "mean_output_tokens_per_second": 109,
+      "median_output_tokens_per_second": 105,
+      "mean_output_tokens_per_second": 105,
       "release_date": "2026-07-09"
     },
     {
@@ -4452,8 +4452,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": 0.25
       },
-      "median_output_tokens_per_second": 103,
-      "mean_output_tokens_per_second": 103,
+      "median_output_tokens_per_second": 100,
+      "mean_output_tokens_per_second": 100,
       "release_date": "2026-07-09"
     },
     {
@@ -4467,8 +4467,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": 0.25
       },
-      "median_output_tokens_per_second": 97,
-      "mean_output_tokens_per_second": 97,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-07-09"
     },
     {
@@ -4482,8 +4482,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": 0.25
       },
-      "median_output_tokens_per_second": 103,
-      "mean_output_tokens_per_second": 103,
+      "median_output_tokens_per_second": 102,
+      "mean_output_tokens_per_second": 102,
       "release_date": "2026-07-09"
     },
     {
@@ -4497,8 +4497,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": 0.25
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 93,
+      "mean_output_tokens_per_second": 93,
       "release_date": "2026-07-09"
     },
     {
@@ -4512,8 +4512,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": 0.25
       },
-      "median_output_tokens_per_second": 100,
-      "mean_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": 102,
+      "mean_output_tokens_per_second": 102,
       "release_date": "2026-07-09"
     },
     {
@@ -4527,8 +4527,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 102,
-      "mean_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": 108,
+      "mean_output_tokens_per_second": 108,
       "release_date": "2026-07-09"
     },
     {
@@ -4542,8 +4542,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 103,
-      "mean_output_tokens_per_second": 103,
+      "median_output_tokens_per_second": 104,
+      "mean_output_tokens_per_second": 104,
       "release_date": "2026-07-09"
     },
     {
@@ -4557,8 +4557,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 89,
-      "mean_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": 94,
+      "mean_output_tokens_per_second": 94,
       "release_date": "2026-07-09"
     },
     {
@@ -4587,8 +4587,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 98,
-      "mean_output_tokens_per_second": 98,
+      "median_output_tokens_per_second": 101,
+      "mean_output_tokens_per_second": 101,
       "release_date": "2026-07-09"
     },
     {
@@ -4602,23 +4602,23 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": 6.25
       },
-      "median_output_tokens_per_second": 101,
-      "mean_output_tokens_per_second": 101,
+      "median_output_tokens_per_second": 106,
+      "mean_output_tokens_per_second": 106,
       "release_date": "2026-07-09"
     },
     {
       "name": "GPT-5.6 Terra (Max)",
       "slug": "gpt-5-6-terra",
       "intelligence_index": 32,
-      "cost_per_task": 3.73,
+      "cost_per_task": 3.87,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 12,
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 94,
+      "mean_output_tokens_per_second": 94,
       "release_date": "2026-07-09"
     },
     {
@@ -4632,8 +4632,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 91,
-      "mean_output_tokens_per_second": 91,
+      "median_output_tokens_per_second": 89,
+      "mean_output_tokens_per_second": 89,
       "release_date": "2026-07-09"
     },
     {
@@ -4647,8 +4647,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 88,
-      "mean_output_tokens_per_second": 88,
+      "median_output_tokens_per_second": 90,
+      "mean_output_tokens_per_second": 90,
       "release_date": "2026-07-09"
     },
     {
@@ -4662,8 +4662,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 90,
-      "mean_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": 89,
+      "mean_output_tokens_per_second": 89,
       "release_date": "2026-07-09"
     },
     {
@@ -4692,8 +4692,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 90,
-      "mean_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": 88,
+      "mean_output_tokens_per_second": 88,
       "release_date": "2026-07-09"
     },
     {
@@ -4722,8 +4722,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 121,
-      "mean_output_tokens_per_second": 121,
+      "median_output_tokens_per_second": 126,
+      "mean_output_tokens_per_second": 126,
       "release_date": "2025-09-23"
     },
     {
@@ -4737,8 +4737,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 99,
+      "mean_output_tokens_per_second": 99,
       "release_date": "2025-08-07"
     },
     {
@@ -4752,8 +4752,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 87,
-      "mean_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": 100,
+      "mean_output_tokens_per_second": 100,
       "release_date": "2025-08-07"
     },
     {
@@ -4767,8 +4767,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 100,
-      "mean_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": 116,
+      "mean_output_tokens_per_second": 116,
       "release_date": "2025-08-07"
     },
     {
@@ -4782,8 +4782,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 86,
-      "mean_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": 100,
+      "mean_output_tokens_per_second": 100,
       "release_date": "2025-08-07"
     },
     {
@@ -4797,8 +4797,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 84,
+      "mean_output_tokens_per_second": 84,
       "release_date": "2025-08-07"
     },
     {
@@ -4812,8 +4812,8 @@
         "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2025-08-07"
     },
     {
@@ -4827,8 +4827,8 @@
         "price_1m_cache_hit_tokens": 0.005,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 271,
-      "mean_output_tokens_per_second": 271,
+      "median_output_tokens_per_second": 279,
+      "mean_output_tokens_per_second": 279,
       "release_date": "2025-08-07"
     },
     {
@@ -4842,8 +4842,8 @@
         "price_1m_cache_hit_tokens": 0.005,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 254,
-      "mean_output_tokens_per_second": 254,
+      "median_output_tokens_per_second": 268,
+      "mean_output_tokens_per_second": 268,
       "release_date": "2025-08-07"
     },
     {
@@ -4857,30 +4857,15 @@
         "price_1m_cache_hit_tokens": 0.005,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 138,
-      "mean_output_tokens_per_second": 138,
+      "median_output_tokens_per_second": 140,
+      "mean_output_tokens_per_second": 140,
       "release_date": "2025-08-07"
     },
     {
       "name": "GPT-6.1 Sol (Max)",
       "slug": "gpt-6-1-sol",
       "intelligence_index": 55,
-      "cost_per_task": 1.27,
-      "pricing": {
-        "price_1m_input_tokens": 2,
-        "price_1m_output_tokens": 10,
-        "price_1m_cache_hit_tokens": 0.1,
-        "price_1m_cache_write_tokens": 2.5
-      },
-      "median_output_tokens_per_second": 48,
-      "mean_output_tokens_per_second": 48,
-      "release_date": "2026-09-29"
-    },
-    {
-      "name": "GPT-6.1 Sol (High)",
-      "slug": "gpt-6-1-sol-high",
-      "intelligence_index": 50,
-      "cost_per_task": 0.59,
+      "cost_per_task": 1.46,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 10,
@@ -4892,48 +4877,63 @@
       "release_date": "2026-09-29"
     },
     {
-      "name": "GPT-6.1 Sol (Low)",
-      "slug": "gpt-6-1-sol-low",
-      "intelligence_index": 35,
-      "cost_per_task": 0.16,
+      "name": "GPT-6.1 Sol (High)",
+      "slug": "gpt-6-1-sol-high",
+      "intelligence_index": 50,
+      "cost_per_task": 0.64,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 48,
-      "mean_output_tokens_per_second": 48,
+      "median_output_tokens_per_second": 42,
+      "mean_output_tokens_per_second": 42,
+      "release_date": "2026-09-29"
+    },
+    {
+      "name": "GPT-6.1 Sol (Low)",
+      "slug": "gpt-6-1-sol-low",
+      "intelligence_index": 35,
+      "cost_per_task": 0.17,
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "median_output_tokens_per_second": 46,
+      "mean_output_tokens_per_second": 46,
       "release_date": "2026-09-29"
     },
     {
       "name": "GPT-6.1 Sol (Medium)",
       "slug": "gpt-6-1-sol-medium",
       "intelligence_index": 46,
-      "cost_per_task": 0.36,
+      "cost_per_task": 0.38,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 47,
-      "mean_output_tokens_per_second": 47,
+      "median_output_tokens_per_second": 44,
+      "mean_output_tokens_per_second": 44,
       "release_date": "2026-09-29"
     },
     {
       "name": "GPT-6.1 Sol (Xhigh)",
       "slug": "gpt-6-1-sol-xhigh",
       "intelligence_index": 52,
-      "cost_per_task": 0.76,
+      "cost_per_task": 0.85,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 45,
-      "mean_output_tokens_per_second": 45,
+      "median_output_tokens_per_second": 42,
+      "mean_output_tokens_per_second": 42,
       "release_date": "2026-09-29"
     },
     {
@@ -4947,8 +4947,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 60,
+      "mean_output_tokens_per_second": 60,
       "release_date": "2026-10-26"
     },
     {
@@ -4962,8 +4962,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 61,
-      "mean_output_tokens_per_second": 61,
+      "median_output_tokens_per_second": 60,
+      "mean_output_tokens_per_second": 60,
       "release_date": "2026-10-26"
     },
     {
@@ -4992,8 +4992,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 61,
-      "mean_output_tokens_per_second": 61,
+      "median_output_tokens_per_second": 58,
+      "mean_output_tokens_per_second": 58,
       "release_date": "2026-10-26"
     },
     {
@@ -5007,8 +5007,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 58,
-      "mean_output_tokens_per_second": 58,
+      "median_output_tokens_per_second": 56,
+      "mean_output_tokens_per_second": 56,
       "release_date": "2026-10-26"
     },
     {
@@ -5022,8 +5022,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": 1.25
       },
-      "median_output_tokens_per_second": 62,
-      "mean_output_tokens_per_second": 62,
+      "median_output_tokens_per_second": 60,
+      "mean_output_tokens_per_second": 60,
       "release_date": "2026-10-26"
     },
     {
@@ -5037,8 +5037,8 @@
         "price_1m_cache_hit_tokens": 0.4,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 39,
-      "mean_output_tokens_per_second": 39,
+      "median_output_tokens_per_second": 38,
+      "mean_output_tokens_per_second": 38,
       "release_date": "2026-11-17"
     },
     {
@@ -5052,8 +5052,8 @@
         "price_1m_cache_hit_tokens": 0.4,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 37,
-      "mean_output_tokens_per_second": 37,
+      "median_output_tokens_per_second": 36,
+      "mean_output_tokens_per_second": 36,
       "release_date": "2026-11-17"
     },
     {
@@ -5067,8 +5067,8 @@
         "price_1m_cache_hit_tokens": 0.4,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 37,
-      "mean_output_tokens_per_second": 37,
+      "median_output_tokens_per_second": 36,
+      "mean_output_tokens_per_second": 36,
       "release_date": "2026-11-17"
     },
     {
@@ -5082,8 +5082,8 @@
         "price_1m_cache_hit_tokens": 0.4,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 38,
-      "mean_output_tokens_per_second": 38,
+      "median_output_tokens_per_second": 37,
+      "mean_output_tokens_per_second": 37,
       "release_date": "2026-11-17"
     },
     {
@@ -5097,8 +5097,8 @@
         "price_1m_cache_hit_tokens": 0.4,
         "price_1m_cache_write_tokens": 10
       },
-      "median_output_tokens_per_second": 39,
-      "mean_output_tokens_per_second": 39,
+      "median_output_tokens_per_second": 37,
+      "mean_output_tokens_per_second": 37,
       "release_date": "2026-11-17"
     },
     {
@@ -5112,8 +5112,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 58,
-      "mean_output_tokens_per_second": 58,
+      "median_output_tokens_per_second": 54,
+      "mean_output_tokens_per_second": 54,
       "release_date": "2026-11-17"
     },
     {
@@ -5127,8 +5127,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 56,
-      "mean_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": 53,
+      "mean_output_tokens_per_second": 53,
       "release_date": "2026-11-17"
     },
     {
@@ -5142,8 +5142,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 57,
-      "mean_output_tokens_per_second": 57,
+      "median_output_tokens_per_second": 55,
+      "mean_output_tokens_per_second": 55,
       "release_date": "2026-11-17"
     },
     {
@@ -5157,8 +5157,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 58,
-      "mean_output_tokens_per_second": 58,
+      "median_output_tokens_per_second": 56,
+      "mean_output_tokens_per_second": 56,
       "release_date": "2026-11-17"
     },
     {
@@ -5172,30 +5172,105 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 59,
-      "mean_output_tokens_per_second": 59,
+      "median_output_tokens_per_second": 56,
+      "mean_output_tokens_per_second": 56,
       "release_date": "2026-11-17"
+    },
+    {
+      "name": "GPT-6.3 Astra (Max)",
+      "slug": "gpt-6-3-astra",
+      "intelligence_index": 64,
+      "cost_per_task": 6.13,
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (High)",
+      "slug": "gpt-6-3-astra-high",
+      "intelligence_index": 61,
+      "cost_per_task": 1.95,
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Low)",
+      "slug": "gpt-6-3-astra-low",
+      "intelligence_index": 43,
+      "cost_per_task": 0.39,
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Medium)",
+      "slug": "gpt-6-3-astra-medium",
+      "intelligence_index": 57,
+      "cost_per_task": 1.01,
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Persistent)",
+      "slug": "gpt-6-3-astra-persistent",
+      "intelligence_index": 63,
+      "cost_per_task": 18.53,
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "slug": "gpt-6-3-astra-xhigh",
+      "intelligence_index": 62,
+      "cost_per_task": 2.74,
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
     },
     {
       "name": "GPT-6 Astra (Max)",
       "slug": "gpt-6-astra",
       "intelligence_index": 57,
-      "cost_per_task": 6.24,
-      "pricing": {
-        "price_1m_input_tokens": 10,
-        "price_1m_output_tokens": 50,
-        "price_1m_cache_hit_tokens": 1,
-        "price_1m_cache_write_tokens": 12.5
-      },
-      "median_output_tokens_per_second": 48,
-      "mean_output_tokens_per_second": 48,
-      "release_date": "2026-09-03"
-    },
-    {
-      "name": "GPT-6 Astra (High)",
-      "slug": "gpt-6-astra-high",
-      "intelligence_index": 55,
-      "cost_per_task": 3.24,
+      "cost_per_task": 7.09,
       "pricing": {
         "price_1m_input_tokens": 10,
         "price_1m_output_tokens": 50,
@@ -5207,100 +5282,85 @@
       "release_date": "2026-09-03"
     },
     {
-      "name": "GPT-6 Astra (Low)",
-      "slug": "gpt-6-astra-low",
-      "intelligence_index": 43,
-      "cost_per_task": 1.42,
+      "name": "GPT-6 Astra (High)",
+      "slug": "gpt-6-astra-high",
+      "intelligence_index": 55,
+      "cost_per_task": 3.45,
       "pricing": {
         "price_1m_input_tokens": 10,
         "price_1m_output_tokens": 50,
         "price_1m_cache_hit_tokens": 1,
         "price_1m_cache_write_tokens": 12.5
       },
-      "median_output_tokens_per_second": 52,
-      "mean_output_tokens_per_second": 52,
+      "median_output_tokens_per_second": 44,
+      "mean_output_tokens_per_second": 44,
+      "release_date": "2026-09-03"
+    },
+    {
+      "name": "GPT-6 Astra (Low)",
+      "slug": "gpt-6-astra-low",
+      "intelligence_index": 43,
+      "cost_per_task": 1.54,
+      "pricing": {
+        "price_1m_input_tokens": 10,
+        "price_1m_output_tokens": 50,
+        "price_1m_cache_hit_tokens": 1,
+        "price_1m_cache_write_tokens": 12.5
+      },
+      "median_output_tokens_per_second": 49,
+      "mean_output_tokens_per_second": 49,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Astra (Medium)",
       "slug": "gpt-6-astra-medium",
       "intelligence_index": 52,
-      "cost_per_task": 2.73,
+      "cost_per_task": 3,
       "pricing": {
         "price_1m_input_tokens": 10,
         "price_1m_output_tokens": 50,
         "price_1m_cache_hit_tokens": 1,
         "price_1m_cache_write_tokens": 12.5
       },
-      "median_output_tokens_per_second": 48,
-      "mean_output_tokens_per_second": 48,
+      "median_output_tokens_per_second": 47,
+      "mean_output_tokens_per_second": 47,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Astra (Xhigh)",
       "slug": "gpt-6-astra-xhigh",
       "intelligence_index": 55,
-      "cost_per_task": 3.66,
+      "cost_per_task": 3.91,
       "pricing": {
         "price_1m_input_tokens": 10,
         "price_1m_output_tokens": 50,
         "price_1m_cache_hit_tokens": 1,
         "price_1m_cache_write_tokens": 12.5
       },
-      "median_output_tokens_per_second": 48,
-      "mean_output_tokens_per_second": 48,
+      "median_output_tokens_per_second": 45,
+      "mean_output_tokens_per_second": 45,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Luna (Max)",
       "slug": "gpt-6-luna",
       "intelligence_index": 28,
-      "cost_per_task": 0.15,
+      "cost_per_task": 0.2,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": 0.13
       },
-      "median_output_tokens_per_second": 152,
-      "mean_output_tokens_per_second": 152,
+      "median_output_tokens_per_second": 150,
+      "mean_output_tokens_per_second": 150,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Luna (High)",
       "slug": "gpt-6-luna-high",
       "intelligence_index": 21,
-      "cost_per_task": 0.0729,
-      "pricing": {
-        "price_1m_input_tokens": 0.1,
-        "price_1m_output_tokens": 0.5,
-        "price_1m_cache_hit_tokens": 0.01,
-        "price_1m_cache_write_tokens": 0.13
-      },
-      "median_output_tokens_per_second": 136,
-      "mean_output_tokens_per_second": 136,
-      "release_date": "2026-09-22"
-    },
-    {
-      "name": "GPT-6 Luna (Low)",
-      "slug": "gpt-6-luna-low",
-      "intelligence_index": 10,
-      "cost_per_task": 0.0051,
-      "pricing": {
-        "price_1m_input_tokens": 0.1,
-        "price_1m_output_tokens": 0.5,
-        "price_1m_cache_hit_tokens": 0.01,
-        "price_1m_cache_write_tokens": 0.13
-      },
-      "median_output_tokens_per_second": 122,
-      "mean_output_tokens_per_second": 122,
-      "release_date": "2026-09-22"
-    },
-    {
-      "name": "GPT-6 Luna (Medium)",
-      "slug": "gpt-6-luna-medium",
-      "intelligence_index": 18,
-      "cost_per_task": 0.0422,
+      "cost_per_task": 0.0845,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
@@ -5312,10 +5372,40 @@
       "release_date": "2026-09-22"
     },
     {
+      "name": "GPT-6 Luna (Low)",
+      "slug": "gpt-6-luna-low",
+      "intelligence_index": 10,
+      "cost_per_task": 0.0056,
+      "pricing": {
+        "price_1m_input_tokens": 0.1,
+        "price_1m_output_tokens": 0.5,
+        "price_1m_cache_hit_tokens": 0.01,
+        "price_1m_cache_write_tokens": 0.13
+      },
+      "median_output_tokens_per_second": 118,
+      "mean_output_tokens_per_second": 118,
+      "release_date": "2026-09-22"
+    },
+    {
+      "name": "GPT-6 Luna (Medium)",
+      "slug": "gpt-6-luna-medium",
+      "intelligence_index": 18,
+      "cost_per_task": 0.0459,
+      "pricing": {
+        "price_1m_input_tokens": 0.1,
+        "price_1m_output_tokens": 0.5,
+        "price_1m_cache_hit_tokens": 0.01,
+        "price_1m_cache_write_tokens": 0.13
+      },
+      "median_output_tokens_per_second": 133,
+      "mean_output_tokens_per_second": 133,
+      "release_date": "2026-09-22"
+    },
+    {
       "name": "GPT-6 Luna (Non-reasoning)",
       "slug": "gpt-6-luna-non-reasoning",
       "intelligence_index": 9,
-      "cost_per_task": 0.0714,
+      "cost_per_task": 0.0985,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
@@ -5330,7 +5420,7 @@
       "name": "GPT-6 Luna (Xhigh)",
       "slug": "gpt-6-luna-xhigh",
       "intelligence_index": 23,
-      "cost_per_task": 0.1,
+      "cost_per_task": 0.14,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
@@ -5345,15 +5435,15 @@
       "name": "GPT-6 Sol (Max)",
       "slug": "gpt-6-sol",
       "intelligence_index": 44,
-      "cost_per_task": 2.47,
+      "cost_per_task": 3.28,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 10,
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 121,
-      "mean_output_tokens_per_second": 121,
+      "median_output_tokens_per_second": 117,
+      "mean_output_tokens_per_second": 117,
       "release_date": "2026-09-22"
     },
     {
@@ -5382,8 +5472,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 109,
-      "mean_output_tokens_per_second": 109,
+      "median_output_tokens_per_second": 107,
+      "mean_output_tokens_per_second": 107,
       "release_date": "2026-09-22"
     },
     {
@@ -5397,8 +5487,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 96,
-      "mean_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": 94,
+      "mean_output_tokens_per_second": 94,
       "release_date": "2026-09-22"
     },
     {
@@ -5427,8 +5517,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": 2.5
       },
-      "median_output_tokens_per_second": 102,
-      "mean_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": 99,
+      "mean_output_tokens_per_second": 99,
       "release_date": "2026-09-22"
     },
     {
@@ -5457,8 +5547,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 212,
-      "mean_output_tokens_per_second": 212,
+      "median_output_tokens_per_second": 202,
+      "mean_output_tokens_per_second": 202,
       "release_date": "2025-08-05"
     },
     {
@@ -5467,13 +5557,13 @@
       "intelligence_index": null,
       "cost_per_task": null,
       "pricing": {
-        "price_1m_input_tokens": 0.15,
-        "price_1m_output_tokens": 0.6,
-        "price_1m_cache_hit_tokens": 0.15,
+        "price_1m_input_tokens": 0.13,
+        "price_1m_output_tokens": 0.59,
+        "price_1m_cache_hit_tokens": 0.13,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 185,
-      "mean_output_tokens_per_second": 185,
+      "median_output_tokens_per_second": 195,
+      "mean_output_tokens_per_second": 195,
       "release_date": "2025-08-05"
     },
     {
@@ -5487,8 +5577,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 167,
-      "mean_output_tokens_per_second": 167,
+      "median_output_tokens_per_second": 165,
+      "mean_output_tokens_per_second": 165,
       "release_date": "2025-08-05"
     },
     {
@@ -5502,8 +5592,8 @@
         "price_1m_cache_hit_tokens": 0.07,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 185,
-      "mean_output_tokens_per_second": 185,
+      "median_output_tokens_per_second": 179,
+      "mean_output_tokens_per_second": 179,
       "release_date": "2025-08-05"
     },
     {
@@ -5697,8 +5787,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 42,
-      "mean_output_tokens_per_second": 42,
+      "median_output_tokens_per_second": 46,
+      "mean_output_tokens_per_second": 46,
       "release_date": "2026-08-25"
     },
     {
@@ -5787,8 +5877,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 69,
-      "mean_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": 68,
+      "mean_output_tokens_per_second": 68,
       "release_date": "2025-07-10"
     },
     {
@@ -5877,8 +5967,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 121,
-      "mean_output_tokens_per_second": 121,
+      "median_output_tokens_per_second": 127,
+      "mean_output_tokens_per_second": 127,
       "release_date": "2026-04-07"
     },
     {
@@ -5892,8 +5982,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 82,
-      "mean_output_tokens_per_second": 82,
+      "median_output_tokens_per_second": 81,
+      "mean_output_tokens_per_second": 81,
       "release_date": "2026-04-30"
     },
     {
@@ -5907,8 +5997,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 82,
-      "mean_output_tokens_per_second": 82,
+      "median_output_tokens_per_second": 83,
+      "mean_output_tokens_per_second": 83,
       "release_date": "2026-04-30"
     },
     {
@@ -5922,8 +6012,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 76,
+      "mean_output_tokens_per_second": 76,
       "release_date": "2026-04-30"
     },
     {
@@ -5937,8 +6027,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 82,
-      "mean_output_tokens_per_second": 82,
+      "median_output_tokens_per_second": 88,
+      "mean_output_tokens_per_second": 88,
       "release_date": "2026-04-30"
     },
     {
@@ -5952,8 +6042,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 61,
-      "mean_output_tokens_per_second": 61,
+      "median_output_tokens_per_second": 68,
+      "mean_output_tokens_per_second": 68,
       "release_date": "2026-07-08"
     },
     {
@@ -5967,8 +6057,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 85,
-      "mean_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": 91,
+      "mean_output_tokens_per_second": 91,
       "release_date": "2026-08-12"
     },
     {
@@ -5982,8 +6072,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 77,
-      "mean_output_tokens_per_second": 77,
+      "median_output_tokens_per_second": 85,
+      "mean_output_tokens_per_second": 85,
       "release_date": "2026-08-12"
     },
     {
@@ -5997,60 +6087,60 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 88,
-      "mean_output_tokens_per_second": 88,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-08-12"
     },
     {
       "name": "Grok 4.6 (Xhigh)",
       "slug": "grok-4-6-xhigh",
       "intelligence_index": 31,
-      "cost_per_task": 4.68,
+      "cost_per_task": 6.26,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 6,
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 73,
-      "mean_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": 78,
+      "mean_output_tokens_per_second": 78,
       "release_date": "2026-08-12"
     },
     {
       "name": "Grok 4.7 (Xhigh)",
       "slug": "grok-4-7",
       "intelligence_index": 35,
-      "cost_per_task": 7.77,
+      "cost_per_task": 12.43,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 6,
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-09-21"
     },
     {
       "name": "Grok 4.7 (High)",
       "slug": "grok-4-7-high",
       "intelligence_index": 35,
-      "cost_per_task": 6.18,
+      "cost_per_task": 9.39,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 6,
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 92,
-      "mean_output_tokens_per_second": 92,
+      "median_output_tokens_per_second": 91,
+      "mean_output_tokens_per_second": 91,
       "release_date": "2026-09-21"
     },
     {
       "name": "Grok 4.7 (Low)",
       "slug": "grok-4-7-low",
       "intelligence_index": 31,
-      "cost_per_task": 2.92,
+      "cost_per_task": 3.72,
       "pricing": {
         "price_1m_input_tokens": 2,
         "price_1m_output_tokens": 6,
@@ -6162,8 +6252,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 31,
-      "mean_output_tokens_per_second": 31,
+      "median_output_tokens_per_second": 33,
+      "mean_output_tokens_per_second": 33,
       "release_date": "2025-08-27"
     },
     {
@@ -6222,8 +6312,8 @@
         "price_1m_cache_hit_tokens": 0.035,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 75,
+      "mean_output_tokens_per_second": 75,
       "release_date": "2026-07-06"
     },
     {
@@ -6297,8 +6387,8 @@
         "price_1m_cache_hit_tokens": 0.17,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 70,
-      "mean_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": 72,
+      "mean_output_tokens_per_second": 72,
       "release_date": "2026-07-15"
     },
     {
@@ -6312,8 +6402,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 150,
-      "mean_output_tokens_per_second": 150,
+      "median_output_tokens_per_second": 146,
+      "mean_output_tokens_per_second": 146,
       "release_date": "2026-11-20"
     },
     {
@@ -6327,8 +6417,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 126,
-      "mean_output_tokens_per_second": 126,
+      "median_output_tokens_per_second": 122,
+      "mean_output_tokens_per_second": 122,
       "release_date": "2026-11-05"
     },
     {
@@ -6342,8 +6432,8 @@
         "price_1m_cache_hit_tokens": 0.17,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 82,
-      "mean_output_tokens_per_second": 82,
+      "median_output_tokens_per_second": 81,
+      "mean_output_tokens_per_second": 81,
       "release_date": "2026-07-15"
     },
     {
@@ -6357,8 +6447,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 147,
-      "mean_output_tokens_per_second": 147,
+      "median_output_tokens_per_second": 142,
+      "mean_output_tokens_per_second": 142,
       "release_date": "2026-07-30"
     },
     {
@@ -6372,8 +6462,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 144,
-      "mean_output_tokens_per_second": 144,
+      "median_output_tokens_per_second": 145,
+      "mean_output_tokens_per_second": 145,
       "release_date": "2026-07-30"
     },
     {
@@ -6687,8 +6777,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 301,
-      "mean_output_tokens_per_second": 301,
+      "median_output_tokens_per_second": 292,
+      "mean_output_tokens_per_second": 292,
       "release_date": "2026-09-03"
     },
     {
@@ -6822,8 +6912,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 79,
-      "mean_output_tokens_per_second": 79,
+      "median_output_tokens_per_second": 62,
+      "mean_output_tokens_per_second": 62,
       "release_date": "2025-07-11"
     },
     {
@@ -6837,8 +6927,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 71,
-      "mean_output_tokens_per_second": 71,
+      "median_output_tokens_per_second": 55,
+      "mean_output_tokens_per_second": 55,
       "release_date": "2025-09-05"
     },
     {
@@ -6867,8 +6957,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 126,
-      "mean_output_tokens_per_second": 126,
+      "median_output_tokens_per_second": 133,
+      "mean_output_tokens_per_second": 133,
       "release_date": "2026-01-27"
     },
     {
@@ -6882,8 +6972,8 @@
         "price_1m_cache_hit_tokens": 0.16,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 34,
-      "mean_output_tokens_per_second": 34,
+      "median_output_tokens_per_second": 37,
+      "mean_output_tokens_per_second": 37,
       "release_date": "2026-04-20"
     },
     {
@@ -6897,8 +6987,8 @@
         "price_1m_cache_hit_tokens": 0.16,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 31,
-      "mean_output_tokens_per_second": 31,
+      "median_output_tokens_per_second": 34,
+      "mean_output_tokens_per_second": 34,
       "release_date": "2026-04-20"
     },
     {
@@ -6912,8 +7002,8 @@
         "price_1m_cache_hit_tokens": 0.19,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 82,
-      "mean_output_tokens_per_second": 82,
+      "median_output_tokens_per_second": 80,
+      "mean_output_tokens_per_second": 80,
       "release_date": "2026-06-12"
     },
     {
@@ -6927,8 +7017,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 111,
-      "mean_output_tokens_per_second": 111,
+      "median_output_tokens_per_second": 112,
+      "mean_output_tokens_per_second": 112,
       "release_date": "2025-11-06"
     },
     {
@@ -6942,8 +7032,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 42,
-      "mean_output_tokens_per_second": 42,
+      "median_output_tokens_per_second": 45,
+      "mean_output_tokens_per_second": 45,
       "release_date": "2026-07-16"
     },
     {
@@ -6957,8 +7047,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 34,
-      "mean_output_tokens_per_second": 34,
+      "median_output_tokens_per_second": 32,
+      "mean_output_tokens_per_second": 32,
       "release_date": "2026-10-23"
     },
     {
@@ -6972,8 +7062,8 @@
         "price_1m_cache_hit_tokens": 0.3,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 45,
-      "mean_output_tokens_per_second": 45,
+      "median_output_tokens_per_second": 48,
+      "mean_output_tokens_per_second": 48,
       "release_date": "2026-07-16"
     },
     {
@@ -7152,8 +7242,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 313,
-      "mean_output_tokens_per_second": 313,
+      "median_output_tokens_per_second": 254,
+      "mean_output_tokens_per_second": 254,
       "release_date": "2026-10-27"
     },
     {
@@ -7167,8 +7257,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 310,
-      "mean_output_tokens_per_second": 310,
+      "median_output_tokens_per_second": 245,
+      "mean_output_tokens_per_second": 245,
       "release_date": "2026-10-27"
     },
     {
@@ -7227,8 +7317,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 117,
-      "mean_output_tokens_per_second": 117,
+      "median_output_tokens_per_second": 108,
+      "mean_output_tokens_per_second": 108,
       "release_date": "2026-08-04"
     },
     {
@@ -7272,8 +7362,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 173,
-      "mean_output_tokens_per_second": 173,
+      "median_output_tokens_per_second": 180,
+      "mean_output_tokens_per_second": 180,
       "release_date": "2026-08-06"
     },
     {
@@ -7302,8 +7392,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 41,
-      "mean_output_tokens_per_second": 41,
+      "median_output_tokens_per_second": 44,
+      "mean_output_tokens_per_second": 44,
       "release_date": "2026-10-01"
     },
     {
@@ -7332,8 +7422,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 109,
-      "mean_output_tokens_per_second": 109,
+      "median_output_tokens_per_second": 112,
+      "mean_output_tokens_per_second": 112,
       "release_date": "2026-12-05"
     },
     {
@@ -7347,8 +7437,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 46,
-      "mean_output_tokens_per_second": 46,
+      "median_output_tokens_per_second": 42,
+      "mean_output_tokens_per_second": 42,
       "release_date": "2025-09-17"
     },
     {
@@ -7467,8 +7557,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 117,
-      "mean_output_tokens_per_second": 117,
+      "median_output_tokens_per_second": 122,
+      "mean_output_tokens_per_second": 122,
       "release_date": "2024-07-23"
     },
     {
@@ -7587,8 +7677,8 @@
         "price_1m_cache_hit_tokens": 0.71,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 70,
-      "mean_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": 71,
+      "mean_output_tokens_per_second": 71,
       "release_date": "2024-12-06"
     },
     {
@@ -7647,8 +7737,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 70,
-      "mean_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": 73,
+      "mean_output_tokens_per_second": 73,
       "release_date": "2024-04-18"
     },
     {
@@ -7662,8 +7752,8 @@
         "price_1m_cache_hit_tokens": 0.24,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 127,
-      "mean_output_tokens_per_second": 127,
+      "median_output_tokens_per_second": 124,
+      "mean_output_tokens_per_second": 124,
       "release_date": "2025-04-05"
     },
     {
@@ -7677,8 +7767,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 96,
-      "mean_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": 95,
+      "mean_output_tokens_per_second": 95,
       "release_date": "2025-04-05"
     },
     {
@@ -7812,8 +7902,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 83,
-      "mean_output_tokens_per_second": 83,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2025-09-17"
     },
     {
@@ -7832,7 +7922,7 @@
       "release_date": "2026-11-17"
     },
     {
-      "name": "MAI Code 2.1",
+      "name": "MAI Code 2.1 (Max)",
       "slug": "mai-code-2-1",
       "intelligence_index": null,
       "cost_per_task": null,
@@ -7857,8 +7947,8 @@
         "price_1m_cache_hit_tokens": 0.025,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 317,
-      "mean_output_tokens_per_second": 317,
+      "median_output_tokens_per_second": 327,
+      "mean_output_tokens_per_second": 327,
       "release_date": "2026-02-20"
     },
     {
@@ -7872,8 +7962,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 547,
-      "mean_output_tokens_per_second": 547,
+      "median_output_tokens_per_second": 499,
+      "mean_output_tokens_per_second": 499,
       "release_date": "2026-09-08"
     },
     {
@@ -7992,8 +8082,8 @@
         "price_1m_cache_hit_tokens": 0.0028,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 36,
-      "mean_output_tokens_per_second": 36,
+      "median_output_tokens_per_second": 34,
+      "mean_output_tokens_per_second": 34,
       "release_date": "2026-09-21"
     },
     {
@@ -8007,8 +8097,8 @@
         "price_1m_cache_hit_tokens": 0.0036,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 53,
-      "mean_output_tokens_per_second": 53,
+      "median_output_tokens_per_second": 48,
+      "mean_output_tokens_per_second": 48,
       "release_date": "2026-09-21"
     },
     {
@@ -8112,8 +8202,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 111,
-      "mean_output_tokens_per_second": 111,
+      "median_output_tokens_per_second": 108,
+      "mean_output_tokens_per_second": 108,
       "release_date": "2026-12-03"
     },
     {
@@ -8202,8 +8292,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 103,
-      "mean_output_tokens_per_second": 103,
+      "median_output_tokens_per_second": 105,
+      "mean_output_tokens_per_second": 105,
       "release_date": "2025-10-26"
     },
     {
@@ -8229,11 +8319,11 @@
       "pricing": {
         "price_1m_input_tokens": 0.3,
         "price_1m_output_tokens": 1.2,
-        "price_1m_cache_hit_tokens": 0.045,
+        "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 51,
-      "mean_output_tokens_per_second": 51,
+      "median_output_tokens_per_second": 54,
+      "mean_output_tokens_per_second": 54,
       "release_date": "2026-02-12"
     },
     {
@@ -8247,8 +8337,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 49,
-      "mean_output_tokens_per_second": 49,
+      "median_output_tokens_per_second": null,
+      "mean_output_tokens_per_second": null,
       "release_date": "2026-03-18"
     },
     {
@@ -8262,8 +8352,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": 0.38
       },
-      "median_output_tokens_per_second": 100,
-      "mean_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": 104,
+      "mean_output_tokens_per_second": 104,
       "release_date": "2026-06-01"
     },
     {
@@ -8277,8 +8367,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 127,
-      "mean_output_tokens_per_second": 127,
+      "median_output_tokens_per_second": 121,
+      "mean_output_tokens_per_second": 121,
       "release_date": "2026-10-19"
     },
     {
@@ -8292,8 +8382,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 99,
-      "mean_output_tokens_per_second": 99,
+      "median_output_tokens_per_second": 83,
+      "mean_output_tokens_per_second": 83,
       "release_date": "2026-12-03"
     },
     {
@@ -8307,8 +8397,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 85,
-      "mean_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2026-12-03"
     },
     {
@@ -8322,8 +8412,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 85,
-      "mean_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": 80,
+      "mean_output_tokens_per_second": 80,
       "release_date": "2026-12-03"
     },
     {
@@ -8337,8 +8427,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 85,
-      "mean_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2026-12-03"
     },
     {
@@ -8352,8 +8442,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 87,
-      "mean_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": 89,
+      "mean_output_tokens_per_second": 89,
       "release_date": "2026-12-03"
     },
     {
@@ -8382,8 +8472,8 @@
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 141,
-      "mean_output_tokens_per_second": 141,
+      "median_output_tokens_per_second": 145,
+      "mean_output_tokens_per_second": 145,
       "release_date": "2025-12-02"
     },
     {
@@ -8397,8 +8487,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 84,
-      "mean_output_tokens_per_second": 84,
+      "median_output_tokens_per_second": 83,
+      "mean_output_tokens_per_second": 83,
       "release_date": "2025-12-02"
     },
     {
@@ -8487,8 +8577,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 77,
-      "mean_output_tokens_per_second": 77,
+      "median_output_tokens_per_second": 74,
+      "mean_output_tokens_per_second": 74,
       "release_date": "2025-12-02"
     },
     {
@@ -8517,8 +8607,8 @@
         "price_1m_cache_hit_tokens": 0.07,
         "price_1m_cache_write_tokens": 0.7
       },
-      "median_output_tokens_per_second": 88,
-      "mean_output_tokens_per_second": 88,
+      "median_output_tokens_per_second": 83,
+      "mean_output_tokens_per_second": 83,
       "release_date": "2026-10-29"
     },
     {
@@ -8532,8 +8622,8 @@
         "price_1m_cache_hit_tokens": 0.07,
         "price_1m_cache_write_tokens": 1.36
       },
-      "median_output_tokens_per_second": 102,
-      "mean_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": 97,
+      "mean_output_tokens_per_second": 97,
       "release_date": "2026-10-06"
     },
     {
@@ -8562,8 +8652,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 35,
-      "mean_output_tokens_per_second": 35,
+      "median_output_tokens_per_second": 37,
+      "mean_output_tokens_per_second": 37,
       "release_date": "2025-05-07"
     },
     {
@@ -8592,8 +8682,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 139,
-      "mean_output_tokens_per_second": 139,
+      "median_output_tokens_per_second": 140,
+      "mean_output_tokens_per_second": 140,
       "release_date": "2026-04-29"
     },
     {
@@ -8652,8 +8742,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 78,
-      "mean_output_tokens_per_second": 78,
+      "median_output_tokens_per_second": 73,
+      "mean_output_tokens_per_second": 73,
       "release_date": "2025-01-30"
     },
     {
@@ -8682,8 +8772,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 38,
-      "mean_output_tokens_per_second": 38,
+      "median_output_tokens_per_second": 40,
+      "mean_output_tokens_per_second": 40,
       "release_date": "2025-06-20"
     },
     {
@@ -8697,8 +8787,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 122,
-      "mean_output_tokens_per_second": 122,
+      "median_output_tokens_per_second": 125,
+      "mean_output_tokens_per_second": 125,
       "release_date": "2026-03-16"
     },
     {
@@ -8727,8 +8817,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 65,
-      "mean_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": 66,
+      "mean_output_tokens_per_second": 66,
       "release_date": "2023-12-11"
     },
     {
@@ -8810,15 +8900,15 @@
       "name": "Muse Ember (Max)",
       "slug": "muse-ember",
       "intelligence_index": 36,
-      "cost_per_task": 0.14,
+      "cost_per_task": 0.18,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
         "price_1m_cache_hit_tokens": 0.004,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 308,
-      "mean_output_tokens_per_second": 308,
+      "median_output_tokens_per_second": 275,
+      "mean_output_tokens_per_second": 275,
       "release_date": "2026-11-09"
     },
     {
@@ -8832,23 +8922,23 @@
         "price_1m_cache_hit_tokens": 0.002,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 296,
-      "mean_output_tokens_per_second": 296,
+      "median_output_tokens_per_second": 270,
+      "mean_output_tokens_per_second": 270,
       "release_date": "2026-12-08"
     },
     {
       "name": "Muse Ember (Xhigh)",
       "slug": "muse-ember-xhigh",
       "intelligence_index": 34,
-      "cost_per_task": 0.12,
+      "cost_per_task": 0.15,
       "pricing": {
         "price_1m_input_tokens": 0.1,
         "price_1m_output_tokens": 0.5,
         "price_1m_cache_hit_tokens": 0.004,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 296,
-      "mean_output_tokens_per_second": 296,
+      "median_output_tokens_per_second": 271,
+      "mean_output_tokens_per_second": 271,
       "release_date": "2026-11-09"
     },
     {
@@ -8862,8 +8952,8 @@
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 86,
-      "mean_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": 77,
+      "mean_output_tokens_per_second": 77,
       "release_date": "2026-08-10"
     },
     {
@@ -8892,8 +8982,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 242,
-      "mean_output_tokens_per_second": 242,
+      "median_output_tokens_per_second": 240,
+      "mean_output_tokens_per_second": 240,
       "release_date": "2026-07-09"
     },
     {
@@ -8907,8 +8997,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 260,
-      "mean_output_tokens_per_second": 260,
+      "median_output_tokens_per_second": 249,
+      "mean_output_tokens_per_second": 249,
       "release_date": "2026-08-05"
     },
     {
@@ -8922,8 +9012,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 108,
-      "mean_output_tokens_per_second": 108,
+      "median_output_tokens_per_second": 114,
+      "mean_output_tokens_per_second": 114,
       "release_date": "2026-09-02"
     },
     {
@@ -8937,8 +9027,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 195,
-      "mean_output_tokens_per_second": 195,
+      "median_output_tokens_per_second": 182,
+      "mean_output_tokens_per_second": 182,
       "release_date": "2026-09-02"
     },
     {
@@ -8952,8 +9042,8 @@
         "price_1m_cache_hit_tokens": 0.15,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 209,
-      "mean_output_tokens_per_second": 209,
+      "median_output_tokens_per_second": 208,
+      "mean_output_tokens_per_second": 208,
       "release_date": "2026-10-15"
     },
     {
@@ -8967,8 +9057,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 92,
-      "mean_output_tokens_per_second": 92,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2026-10-12"
     },
     {
@@ -8997,8 +9087,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 94,
-      "mean_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": 97,
+      "mean_output_tokens_per_second": 97,
       "release_date": "2026-10-12"
     },
     {
@@ -9102,8 +9192,8 @@
         "price_1m_cache_hit_tokens": 0.035,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 261,
-      "mean_output_tokens_per_second": 261,
+      "median_output_tokens_per_second": 307,
+      "mean_output_tokens_per_second": 307,
       "release_date": "2026-08-11"
     },
     {
@@ -9117,8 +9207,8 @@
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 338,
-      "mean_output_tokens_per_second": 338,
+      "median_output_tokens_per_second": 342,
+      "mean_output_tokens_per_second": 342,
       "release_date": "2026-10-15"
     },
     {
@@ -9177,8 +9267,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 259,
-      "mean_output_tokens_per_second": 259,
+      "median_output_tokens_per_second": 253,
+      "mean_output_tokens_per_second": 253,
       "release_date": "2026-06-09"
     },
     {
@@ -9192,8 +9282,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 107,
-      "mean_output_tokens_per_second": 107,
+      "median_output_tokens_per_second": 108,
+      "mean_output_tokens_per_second": 108,
       "release_date": "2025-10-29"
     },
     {
@@ -9207,8 +9297,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 146,
-      "mean_output_tokens_per_second": 146,
+      "median_output_tokens_per_second": 148,
+      "mean_output_tokens_per_second": 148,
       "release_date": "2025-10-29"
     },
     {
@@ -9222,8 +9312,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 138,
-      "mean_output_tokens_per_second": 138,
+      "median_output_tokens_per_second": 142,
+      "mean_output_tokens_per_second": 142,
       "release_date": "2025-10-29"
     },
     {
@@ -9237,8 +9327,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 140,
-      "mean_output_tokens_per_second": 140,
+      "median_output_tokens_per_second": 142,
+      "mean_output_tokens_per_second": 142,
       "release_date": "2025-10-29"
     },
     {
@@ -9297,8 +9387,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 108,
-      "mean_output_tokens_per_second": 108,
+      "median_output_tokens_per_second": 105,
+      "mean_output_tokens_per_second": 105,
       "release_date": "2025-11-27"
     },
     {
@@ -9312,8 +9402,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 90,
-      "mean_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": 89,
+      "mean_output_tokens_per_second": 89,
       "release_date": "2025-11-27"
     },
     {
@@ -9327,8 +9417,8 @@
         "price_1m_cache_hit_tokens": 0.31,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 100,
-      "mean_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": 96,
+      "mean_output_tokens_per_second": 96,
       "release_date": "2025-11-27"
     },
     {
@@ -9342,8 +9432,8 @@
         "price_1m_cache_hit_tokens": 0.015,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 148,
-      "mean_output_tokens_per_second": 148,
+      "median_output_tokens_per_second": 139,
+      "mean_output_tokens_per_second": 139,
       "release_date": "2024-12-03"
     },
     {
@@ -9357,8 +9447,8 @@
         "price_1m_cache_hit_tokens": 0.0088,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 221,
-      "mean_output_tokens_per_second": 221,
+      "median_output_tokens_per_second": 224,
+      "mean_output_tokens_per_second": 224,
       "release_date": "2024-12-03"
     },
     {
@@ -9387,8 +9477,8 @@
         "price_1m_cache_hit_tokens": 0.2,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 90,
-      "mean_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": 85,
+      "mean_output_tokens_per_second": 85,
       "release_date": "2024-12-03"
     },
     {
@@ -9402,8 +9492,8 @@
         "price_1m_cache_hit_tokens": 0.03,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 174,
-      "mean_output_tokens_per_second": 174,
+      "median_output_tokens_per_second": 180,
+      "mean_output_tokens_per_second": 180,
       "release_date": "2025-12-15"
     },
     {
@@ -9417,8 +9507,8 @@
         "price_1m_cache_hit_tokens": 0.045,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 174,
-      "mean_output_tokens_per_second": 174,
+      "median_output_tokens_per_second": 172,
+      "mean_output_tokens_per_second": 172,
       "release_date": "2025-12-15"
     },
     {
@@ -9447,8 +9537,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 185,
-      "mean_output_tokens_per_second": 185,
+      "median_output_tokens_per_second": 196,
+      "mean_output_tokens_per_second": 196,
       "release_date": "2026-03-11"
     },
     {
@@ -9477,8 +9567,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 131,
-      "mean_output_tokens_per_second": 131,
+      "median_output_tokens_per_second": 128,
+      "mean_output_tokens_per_second": 128,
       "release_date": "2025-10-28"
     },
     {
@@ -9507,8 +9597,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 150,
-      "mean_output_tokens_per_second": 150,
+      "median_output_tokens_per_second": 149,
+      "mean_output_tokens_per_second": 149,
       "release_date": "2025-08-18"
     },
     {
@@ -9522,8 +9612,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 148,
-      "mean_output_tokens_per_second": 148,
+      "median_output_tokens_per_second": 147,
+      "mean_output_tokens_per_second": 147,
       "release_date": "2025-08-18"
     },
     {
@@ -9837,8 +9927,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 10,
-      "mean_output_tokens_per_second": 10,
+      "median_output_tokens_per_second": 8,
+      "mean_output_tokens_per_second": 8,
       "release_date": "2025-02-26"
     },
     {
@@ -9882,8 +9972,8 @@
         "price_1m_cache_hit_tokens": 0.006,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 140,
-      "mean_output_tokens_per_second": 140,
+      "median_output_tokens_per_second": 132,
+      "mean_output_tokens_per_second": 132,
       "release_date": "2026-10-07"
     },
     {
@@ -9987,8 +10077,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 29,
-      "mean_output_tokens_per_second": 29,
+      "median_output_tokens_per_second": 30,
+      "mean_output_tokens_per_second": 30,
       "release_date": "2024-09-19"
     },
     {
@@ -10122,8 +10212,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 36,
-      "mean_output_tokens_per_second": 36,
+      "median_output_tokens_per_second": 52,
+      "mean_output_tokens_per_second": 52,
       "release_date": "2025-04-28"
     },
     {
@@ -10137,8 +10227,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 48,
-      "mean_output_tokens_per_second": 48,
+      "median_output_tokens_per_second": 62,
+      "mean_output_tokens_per_second": 62,
       "release_date": "2025-04-28"
     },
     {
@@ -10167,8 +10257,8 @@
         "price_1m_cache_hit_tokens": 0.22,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 46,
-      "mean_output_tokens_per_second": 46,
+      "median_output_tokens_per_second": 43,
+      "mean_output_tokens_per_second": 43,
       "release_date": "2025-07-21"
     },
     {
@@ -10212,8 +10302,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 51,
-      "mean_output_tokens_per_second": 51,
+      "median_output_tokens_per_second": 47,
+      "mean_output_tokens_per_second": 47,
       "release_date": "2025-07-29"
     },
     {
@@ -10242,8 +10332,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 96,
-      "mean_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": 104,
+      "mean_output_tokens_per_second": 104,
       "release_date": "2025-04-28"
     },
     {
@@ -10257,8 +10347,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 117,
-      "mean_output_tokens_per_second": 117,
+      "median_output_tokens_per_second": 128,
+      "mean_output_tokens_per_second": 128,
       "release_date": "2025-04-28"
     },
     {
@@ -10272,8 +10362,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 142,
-      "mean_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": 137,
+      "mean_output_tokens_per_second": 137,
       "release_date": "2025-04-28"
     },
     {
@@ -10287,8 +10377,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 35,
-      "mean_output_tokens_per_second": 35,
+      "median_output_tokens_per_second": 32,
+      "mean_output_tokens_per_second": 32,
       "release_date": "2025-04-28"
     },
     {
@@ -10407,8 +10497,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 100,
-      "mean_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": 102,
+      "mean_output_tokens_per_second": 102,
       "release_date": "2026-02-24"
     },
     {
@@ -10422,8 +10512,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 23,
-      "mean_output_tokens_per_second": 23,
+      "median_output_tokens_per_second": 27,
+      "mean_output_tokens_per_second": 27,
       "release_date": "2026-02-24"
     },
     {
@@ -10437,8 +10527,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 25,
-      "mean_output_tokens_per_second": 25,
+      "median_output_tokens_per_second": 31,
+      "mean_output_tokens_per_second": 31,
       "release_date": "2026-02-24"
     },
     {
@@ -10482,8 +10572,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 130,
-      "mean_output_tokens_per_second": 130,
+      "median_output_tokens_per_second": 131,
+      "mean_output_tokens_per_second": 131,
       "release_date": "2026-02-24"
     },
     {
@@ -10497,8 +10587,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 115,
-      "mean_output_tokens_per_second": 115,
+      "median_output_tokens_per_second": 117,
+      "mean_output_tokens_per_second": 117,
       "release_date": "2026-02-24"
     },
     {
@@ -10572,8 +10662,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 84,
-      "mean_output_tokens_per_second": 84,
+      "median_output_tokens_per_second": 82,
+      "mean_output_tokens_per_second": 82,
       "release_date": "2026-03-02"
     },
     {
@@ -10587,8 +10677,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 132,
-      "mean_output_tokens_per_second": 132,
+      "median_output_tokens_per_second": 128,
+      "mean_output_tokens_per_second": 128,
       "release_date": "2026-03-02"
     },
     {
@@ -10617,8 +10707,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 76,
+      "mean_output_tokens_per_second": 76,
       "release_date": "2026-03-30"
     },
     {
@@ -10647,8 +10737,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 43,
-      "mean_output_tokens_per_second": 43,
+      "median_output_tokens_per_second": 41,
+      "mean_output_tokens_per_second": 41,
       "release_date": "2026-04-22"
     },
     {
@@ -10662,8 +10752,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 104,
-      "mean_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": 101,
+      "mean_output_tokens_per_second": 101,
       "release_date": "2026-04-16"
     },
     {
@@ -10677,8 +10767,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 89,
-      "mean_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": 84,
+      "mean_output_tokens_per_second": 84,
       "release_date": "2026-04-16"
     },
     {
@@ -10707,8 +10797,8 @@
         "price_1m_cache_hit_tokens": 0.05,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 49,
-      "mean_output_tokens_per_second": 49,
+      "median_output_tokens_per_second": 50,
+      "mean_output_tokens_per_second": 50,
       "release_date": "2026-04-02"
     },
     {
@@ -10722,8 +10812,8 @@
         "price_1m_cache_hit_tokens": 0.5,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 154,
-      "mean_output_tokens_per_second": 154,
+      "median_output_tokens_per_second": 153,
+      "mean_output_tokens_per_second": 153,
       "release_date": "2026-05-19"
     },
     {
@@ -10782,8 +10872,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 78,
-      "mean_output_tokens_per_second": 78,
+      "median_output_tokens_per_second": 66,
+      "mean_output_tokens_per_second": 66,
       "release_date": "2026-08-14"
     },
     {
@@ -10797,8 +10887,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 69,
-      "mean_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": 63,
+      "mean_output_tokens_per_second": 63,
       "release_date": "2026-08-14"
     },
     {
@@ -10827,8 +10917,8 @@
         "price_1m_cache_hit_tokens": 0.016,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 95,
-      "mean_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": 91,
+      "mean_output_tokens_per_second": 91,
       "release_date": "2026-08-26"
     },
     {
@@ -10842,8 +10932,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 64,
+      "mean_output_tokens_per_second": 64,
       "release_date": "2026-09-02"
     },
     {
@@ -10857,8 +10947,8 @@
         "price_1m_cache_hit_tokens": 0.25,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 63,
-      "mean_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": 62,
+      "mean_output_tokens_per_second": 62,
       "release_date": "2026-08-03"
     },
     {
@@ -10902,8 +10992,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 155,
-      "mean_output_tokens_per_second": 155,
+      "median_output_tokens_per_second": 164,
+      "mean_output_tokens_per_second": 164,
       "release_date": "2025-07-31"
     },
     {
@@ -10917,8 +11007,8 @@
         "price_1m_cache_hit_tokens": 0.28,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 75,
-      "mean_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": 72,
+      "mean_output_tokens_per_second": 72,
       "release_date": "2025-07-22"
     },
     {
@@ -11037,8 +11127,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 72,
-      "mean_output_tokens_per_second": 72,
+      "median_output_tokens_per_second": 75,
+      "mean_output_tokens_per_second": 75,
       "release_date": "2025-09-22"
     },
     {
@@ -11052,8 +11142,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 86,
-      "mean_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": 88,
+      "mean_output_tokens_per_second": 88,
       "release_date": "2025-09-22"
     },
     {
@@ -11067,8 +11157,8 @@
         "price_1m_cache_hit_tokens": 0.16,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 30,
-      "mean_output_tokens_per_second": 30,
+      "median_output_tokens_per_second": 24,
+      "mean_output_tokens_per_second": 24,
       "release_date": "2025-09-23"
     },
     {
@@ -11217,8 +11307,53 @@
         "price_1m_cache_hit_tokens": 0.003,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 147,
-      "mean_output_tokens_per_second": 147,
+      "median_output_tokens_per_second": 126,
+      "mean_output_tokens_per_second": 126,
+      "release_date": "2026-12-04"
+    },
+    {
+      "name": "Qwen4 35B A3B (High)",
+      "slug": "qwen4-35b-a3b-high",
+      "intelligence_index": 23,
+      "cost_per_task": 0.41,
+      "pricing": {
+        "price_1m_input_tokens": 0.06,
+        "price_1m_output_tokens": 0.36,
+        "price_1m_cache_hit_tokens": 0.003,
+        "price_1m_cache_write_tokens": null
+      },
+      "median_output_tokens_per_second": 110,
+      "mean_output_tokens_per_second": 110,
+      "release_date": "2026-12-04"
+    },
+    {
+      "name": "Qwen4 35B A3B (Low)",
+      "slug": "qwen4-35b-a3b-low",
+      "intelligence_index": 23,
+      "cost_per_task": 0.39,
+      "pricing": {
+        "price_1m_input_tokens": 0.06,
+        "price_1m_output_tokens": 0.36,
+        "price_1m_cache_hit_tokens": 0.003,
+        "price_1m_cache_write_tokens": null
+      },
+      "median_output_tokens_per_second": 107,
+      "mean_output_tokens_per_second": 107,
+      "release_date": "2026-12-04"
+    },
+    {
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "slug": "qwen4-35b-a3b-non-reasoning",
+      "intelligence_index": 14,
+      "cost_per_task": 0.65,
+      "pricing": {
+        "price_1m_input_tokens": 0.06,
+        "price_1m_output_tokens": 0.36,
+        "price_1m_cache_hit_tokens": 0.003,
+        "price_1m_cache_write_tokens": null
+      },
+      "median_output_tokens_per_second": 101,
+      "mean_output_tokens_per_second": 101,
       "release_date": "2026-12-04"
     },
     {
@@ -11232,8 +11367,8 @@
         "price_1m_cache_hit_tokens": 0.075,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 92,
-      "mean_output_tokens_per_second": 92,
+      "median_output_tokens_per_second": 89,
+      "mean_output_tokens_per_second": 89,
       "release_date": "2026-11-16"
     },
     {
@@ -11277,8 +11412,8 @@
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 395,
-      "mean_output_tokens_per_second": 395,
+      "median_output_tokens_per_second": 367,
+      "mean_output_tokens_per_second": 367,
       "release_date": "2026-10-16"
     },
     {
@@ -11307,8 +11442,8 @@
         "price_1m_cache_hit_tokens": null,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 104,
-      "mean_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": 135,
+      "mean_output_tokens_per_second": 135,
       "release_date": "2025-03-10"
     },
     {
@@ -11367,8 +11502,8 @@
         "price_1m_cache_hit_tokens": 0.026,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 232,
-      "mean_output_tokens_per_second": 232,
+      "median_output_tokens_per_second": 234,
+      "mean_output_tokens_per_second": 234,
       "release_date": "2026-03-06"
     },
     {
@@ -11442,8 +11577,8 @@
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 271,
-      "mean_output_tokens_per_second": 271,
+      "median_output_tokens_per_second": 276,
+      "mean_output_tokens_per_second": 276,
       "release_date": "2026-12-08"
     },
     {
@@ -11457,8 +11592,8 @@
         "price_1m_cache_hit_tokens": 0.01,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 253,
-      "mean_output_tokens_per_second": 253,
+      "median_output_tokens_per_second": 261,
+      "mean_output_tokens_per_second": 261,
       "release_date": "2026-09-22"
     },
     {
@@ -11577,8 +11712,8 @@
         "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 155,
-      "mean_output_tokens_per_second": 155,
+      "median_output_tokens_per_second": 154,
+      "mean_output_tokens_per_second": 154,
       "release_date": "2026-08-06"
     },
     {
@@ -11652,8 +11787,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 87,
-      "mean_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": 93,
+      "mean_output_tokens_per_second": 93,
       "release_date": "2026-04-02"
     },
     {
@@ -11667,8 +11802,8 @@
         "price_1m_cache_hit_tokens": 0.02,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 98,
-      "mean_output_tokens_per_second": 98,
+      "median_output_tokens_per_second": 101,
+      "mean_output_tokens_per_second": 101,
       "release_date": "2026-02-02"
     },
     {
@@ -11682,8 +11817,8 @@
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 147,
-      "mean_output_tokens_per_second": 147,
+      "median_output_tokens_per_second": 159,
+      "mean_output_tokens_per_second": 159,
       "release_date": "2026-05-29"
     },
     {
@@ -11712,8 +11847,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 120,
-      "mean_output_tokens_per_second": 120,
+      "median_output_tokens_per_second": 126,
+      "mean_output_tokens_per_second": 126,
       "release_date": "2026-11-30"
     },
     {
@@ -11727,8 +11862,8 @@
         "price_1m_cache_hit_tokens": 0.1,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 89,
-      "mean_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": 87,
+      "mean_output_tokens_per_second": 87,
       "release_date": "2026-09-18"
     },
     {
@@ -11742,8 +11877,8 @@
         "price_1m_cache_hit_tokens": 0.042,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 99,
-      "mean_output_tokens_per_second": 99,
+      "median_output_tokens_per_second": 98,
+      "mean_output_tokens_per_second": 98,
       "release_date": "2026-11-03"
     },
     {
@@ -11757,8 +11892,8 @@
         "price_1m_cache_hit_tokens": 0.003,
         "price_1m_cache_write_tokens": null
       },
-      "median_output_tokens_per_second": 146,
-      "mean_output_tokens_per_second": 146,
+      "median_output_tokens_per_second": 144,
+      "mean_output_tokens_per_second": 144,
       "release_date": "2026-11-16"
     },
     {
