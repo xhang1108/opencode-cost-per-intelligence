@@ -615,6 +615,17 @@
     "free": false,
     "label_pct": null
   },
+  "gpt63astra272ktokens": {
+    "name": "GPT 6.3 Astra (≤ 272K tokens)",
+    "input": 8.0,
+    "output": 40.0,
+    "cache_read": 0.4,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
   "gpt6astra272ktokens": {
     "name": "GPT 6 Astra (≤ 272K tokens)",
     "input": 10.0,
@@ -1009,17 +1020,6 @@
     "list_output": null,
     "list_cache_read": null,
     "free": false,
-    "label_pct": null
-  },
-  "seaglassalphafree": {
-    "name": "Seaglass Alpha Free",
-    "input": 0.0,
-    "output": 0.0,
-    "cache_read": 0.0,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": true,
     "label_pct": null
   },
   "subqsavant14free": {
