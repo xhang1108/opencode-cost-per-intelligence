@@ -44,12 +44,22 @@
   #historyChanges{white-space:pre-line;line-height:1.5}
   .note:empty{display:none}
   .history-ctrl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .history-slider{width:100%;margin:6px 0 2px;accent-color:var(--accent);cursor:pointer}
-  .history-ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--faint)}
-  .history-tick{padding:0 2px;white-space:nowrap;cursor:help}
+  #historyPanel{--history-thumb:16px;--history-track:8px}
+  .history-slider{-webkit-appearance:none;appearance:none;width:100%;height:var(--history-thumb);margin:6px 0 2px;padding:0;border:0;background:transparent;cursor:pointer}
+  .history-slider:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+  .history-slider::-webkit-slider-runnable-track{height:var(--history-track);background:linear-gradient(to right,var(--accent) 0,var(--accent) var(--history-fill,100%),var(--fill) var(--history-fill,100%));border-radius:999px}
+  .history-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:var(--history-thumb);height:var(--history-thumb);margin-top:calc((var(--history-track) - var(--history-thumb))/2);background:var(--accent);border:0;border-radius:50%}
+  .history-slider::-moz-range-track{height:var(--history-track);background:var(--fill);border-radius:999px}
+  .history-slider::-moz-range-progress{height:var(--history-track);background:var(--accent);border-radius:999px}
+  .history-slider::-moz-range-thumb{width:var(--history-thumb);height:var(--history-thumb);background:var(--accent);border:0;border-radius:50%}
+  .history-monthnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0}
+  .history-month{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--muted)}
+  .history-ticks{position:relative;height:14px;margin-inline:calc(var(--history-thumb)/2);font-family:var(--mono);font-size:10px;color:var(--faint)}
+  .history-tick{position:absolute;top:0;transform:translateX(-50%);padding:0 2px;white-space:nowrap;cursor:help}
+  .tick-day{position:relative}
+  .history-tick .history-first{position:absolute;left:calc(100% + 6px);top:0;margin-left:0;white-space:nowrap}
   .history-tick.current{color:var(--text)}
   .history-tick[data-i]{cursor:pointer}
-  .tick-short{display:none}
   .history-first{display:inline-block;margin-left:6px;padding:0 4px;border:.5px solid var(--accent);border-radius:3px;font-style:normal;font-size:9px;color:var(--accent)}
   .head-switches{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
   .switch[hidden]{display:none!important}
@@ -120,12 +130,11 @@
     .act{min-height:32px;padding:8px 10px;font-size:11px}
     .hide-btn{opacity:1;min-width:30px;min-height:30px;padding:6px 8px;font-size:13px}
     .chip{min-height:32px;padding:8px 10px}
+    #historyPanel{--history-thumb:20px}
     .history-slider{height:28px;margin:8px 0 4px}
-    .history-slider::-webkit-slider-thumb{width:20px;height:20px}
-    .history-slider::-moz-range-thumb{width:20px;height:20px;border:0}
+    .history-slider::-webkit-slider-thumb{width:var(--history-thumb);height:var(--history-thumb)}
+    .history-slider::-moz-range-thumb{width:var(--history-thumb);height:var(--history-thumb);border:0}
     .history-tick{padding:8px 2px}
-    .tick-full{display:none}
-    .tick-short{display:inline}
     #tbl th:nth-child(3),#tbl td:nth-child(3),#tbl th:nth-child(4),#tbl td:nth-child(4){display:none}
     th,td{padding:8px 6px}
     td.name{overflow-wrap:anywhere}
@@ -187,6 +196,11 @@
       </div>
     </div>
     <div class="note" style="margin-bottom:8px">Snapshot history is based on our bot's fetch/build date, not the actual release date; dates may lag reality.</div>
+    <div class="history-monthnav">
+      <button id="historyPrevMonth" class="act" aria-label="Previous month" title="Previous month">‹ Prev</button>
+      <span id="historyMonthLabel" class="history-month">—</span>
+      <button id="historyNextMonth" class="act" aria-label="Next month" title="Next month">Next ›</button>
+    </div>
     <input id="historySlider" class="history-slider" type="range" min="0" max="0" step="1" value="0" aria-label="Snapshot date">
     <div id="historyTicks" class="history-ticks"></div>
     <div id="historyChanges" class="note"></div>
@@ -320,7 +334,7 @@ const COLORS = {
   Inkling:'#6BB6C7', Other:'#8A8F98'
 };
 
-let data = null, latestData = null, historyEntries = [], currentHistoryIndex = -1, loadedHistoryIndex = -1, filter = 'all', priceMode = 'go', discountOn = true, sortKey = 'cost', sortAsc = true, priceAnimTimer = null, selectedSlug = null, showLabels = true, searchQuery = '';
+let data = null, latestData = null, historyEntries = [], historyMonths = [], historyMonthIndex = -1, currentHistoryIndex = -1, loadedHistoryIndex = -1, filter = 'all', priceMode = 'go', discountOn = true, sortKey = 'cost', sortAsc = true, priceAnimTimer = null, selectedSlug = null, showLabels = true, searchQuery = '';
 const hiddenCompanies = new Set(), hiddenModels = new Set(), historySnapshots = new Map();
 let historyLoadTimer = null;
 // Monotonic token: a snapshot fetch that resolves after the user moved on is discarded.
@@ -901,28 +915,21 @@ async function initHistory(){
   }
   if(!historyEntries.length){ panel.hidden = true; return; }
   panel.hidden = false;
+  buildHistoryMonths();
   const slider = document.getElementById('historySlider');
-  slider.min = '0';
-  slider.max = String(historyEntries.length - 1);
-  slider.value = String(historyEntries.length - 1);
-  slider.step = '1';
   currentHistoryIndex = loadedHistoryIndex = historyEntries.length - 1;  // default: latest, already loaded
-  document.getElementById('historyTicks').innerHTML = historyEntries.map((e,i)=>{
-    const tip = (e.changes && e.changes.length) ? e.changes.join('\n') : e.date;
-    const first = i === 0 ? '<em class="history-first">DAY 1</em>' : '';
-    return `<span class="history-tick" data-i="${i}" title="${esc(tip)}"><span class="tick-full">${esc(fmtDay(e.date))}</span><span class="tick-short">${esc(fmtDayShort(e.date))}</span>${first}</span>`;
-  }).join('');
-  renderHistoryLabel();
+  historyMonthIndex = historyMonths.length - 1;
+  renderHistoryMonth(historyMonthIndex, currentHistoryMonth().entries.length - 1);
   // Update the label immediately; load the snapshot shortly after the drag
   // settles, and again on release (some browsers skip change on touch).
   slider.addEventListener('input', ()=>{
     renderHistoryLabel();
     if(historyLoadTimer) clearTimeout(historyLoadTimer);
-    historyLoadTimer = setTimeout(()=>viewHistory(+slider.value), 150);
+    historyLoadTimer = setTimeout(()=>viewHistory(historyGlobalIndex(+slider.value)), 150);
   });
   const loadNow = ()=>{
     if(historyLoadTimer) clearTimeout(historyLoadTimer);
-    viewHistory(+slider.value);
+    viewHistory(historyGlobalIndex(+slider.value));
   };
   slider.addEventListener('change', loadNow);
   slider.addEventListener('pointerup', loadNow);
@@ -930,9 +937,12 @@ async function initHistory(){
     const t = e.target.closest('.history-tick[data-i]');
     if(!t) return;
     slider.value = t.dataset.i;
-    viewHistory(+slider.value);
+    viewHistory(historyGlobalIndex(+slider.value));
   });
+  document.getElementById('historyPrevMonth').addEventListener('click', ()=>switchHistoryMonth(-1));
+  document.getElementById('historyNextMonth').addEventListener('click', ()=>switchHistoryMonth(1));
   document.getElementById('historyLatest').addEventListener('click', viewLatest);
+  window.addEventListener('resize', ()=>{ layoutHistoryTicks(); updateHistoryFill(); });
 }
 
 const MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
@@ -940,22 +950,111 @@ const fmtDay = iso => {
   const [y,m,d] = String(iso || '').split('-');
   return (y && m && d) ? `${d} ${MONTHS[+m-1]} ${y}` : (iso || '—');
 };
-const fmtDayShort = iso => {
-  const [y,m,d] = String(iso || '').split('-');
-  return (y && m && d) ? `${d} ${MONTHS[+m-1]}` : (iso || '—');
-};
+function buildHistoryMonths(){
+  const byKey = new Map();
+  historyEntries.forEach((e, globalIndex)=>{
+    const key = String((e && e.date) || '').slice(0, 7);
+    if(!key) return;
+    if(!byKey.has(key)){
+      const [y, m] = key.split('-');
+      byKey.set(key, {key, label:(MONTHS[+m-1] || m)+' '+y, entries:[]});
+    }
+    byKey.get(key).entries.push({entry:e, globalIndex, day:+String(e.date).slice(8, 10)});
+  });
+  historyMonths = [...byKey.values()];
+}
+function currentHistoryMonth(){ return historyMonths[historyMonthIndex] || null; }
+function historyGlobalIndex(localIdx){
+  const month = currentHistoryMonth();
+  if(!month) return -1;
+  const li = Math.max(0, Math.min(month.entries.length - 1, +localIdx || 0));
+  return month.entries[li].globalIndex;
+}
+function nearestHistoryLocalIndex(month, targetDay){
+  let best = 0, bestDiff = Infinity;
+  month.entries.forEach((it, li)=>{
+    const diff = Math.abs(it.day - targetDay);
+    if(diff < bestDiff){ bestDiff = diff; best = li; }
+  });
+  return best;
+}
+function layoutHistoryTicks(){
+  const ticks = document.getElementById('historyTicks');
+  const month = currentHistoryMonth();
+  if(!ticks || !month) return;
+  const tickEls = [...ticks.querySelectorAll('.history-tick')];
+  const n = tickEls.length || month.entries.length;
+  const rowH = (tickEls[0] && tickEls[0].offsetHeight) || 14;
+  const staggered = n > 1 && ticks.clientWidth > 0 && ticks.clientWidth / (n - 1) < 20;
+  ticks.style.height = (rowH * (staggered ? 2 : 1)) + 'px';
+  tickEls.forEach((el, i)=>{
+    el.style.top = (staggered && i % 2 ? rowH : 0) + 'px';
+  });
+}
+function renderHistoryMonth(monthIdx, localIdx){
+  historyMonthIndex = Math.max(0, Math.min(historyMonths.length - 1, +monthIdx || 0));
+  const month = currentHistoryMonth();
+  if(!month) return;
+  const li = Math.max(0, Math.min(month.entries.length - 1, +localIdx || 0));
+  const slider = document.getElementById('historySlider');
+  slider.min = '0';
+  slider.max = String(month.entries.length - 1);
+  slider.step = '1';
+  slider.value = String(li);
+  document.getElementById('historyMonthLabel').textContent = month.label;
+  document.getElementById('historyPrevMonth').disabled = historyMonthIndex === 0;
+  document.getElementById('historyNextMonth').disabled = historyMonthIndex === historyMonths.length - 1;
+  document.getElementById('historyTicks').innerHTML = month.entries.map((it, i)=>{
+    const tip = (it.entry.changes && it.entry.changes.length) ? it.entry.changes.join('\n') : it.entry.date;
+    const first = it.globalIndex === 0 ? '<em class="history-first">DAY 1</em>' : '';
+    const left = month.entries.length === 1 ? 0 : (i / (month.entries.length - 1)) * 100;
+    return `<span class="history-tick" data-i="${i}" style="left:${left}%" title="${esc(tip)}"><span class="tick-day">${esc(String(it.entry.date).slice(8, 10))}${first}</span></span>`;
+  }).join('');
+  layoutHistoryTicks();
+  updateHistoryFill();
+  renderHistoryLabel();
+}
+function syncHistoryUIToGlobal(globalIndex){
+  const g = Math.max(0, Math.min(historyEntries.length - 1, +globalIndex || 0));
+  const mi = historyMonths.findIndex(m=>m.entries.some(it=>it.globalIndex === g));
+  if(mi < 0) return;
+  renderHistoryMonth(mi, historyMonths[mi].entries.findIndex(it=>it.globalIndex === g));
+}
+function switchHistoryMonth(delta){
+  const target = historyMonthIndex + delta;
+  if(target < 0 || target >= historyMonths.length) return;
+  const source = historyEntries[historyGlobalIndex(+document.getElementById('historySlider').value)];
+  const targetDay = source ? +String(source.date).slice(8, 10) : 1;
+  const month = historyMonths[target];
+  const li = nearestHistoryLocalIndex(month, targetDay);
+  if(historyLoadTimer) clearTimeout(historyLoadTimer);
+  renderHistoryMonth(target, li);
+  viewHistory(month.entries[li].globalIndex);
+}
+function updateHistoryFill(){
+  const slider = document.getElementById('historySlider');
+  if(!slider) return;
+  const max = +slider.max || 0;
+  const f = max ? (+slider.value || 0) / max : 0;
+  const w = slider.clientWidth || 0;
+  const thumb = parseFloat(getComputedStyle(slider).getPropertyValue('--history-thumb')) || 16;
+  const pct = w ? ((thumb / 2 + f * (w - thumb)) / w * 100) : f * 100;
+  slider.style.setProperty('--history-fill', (Math.round(pct * 10000) / 10000) + '%');
+}
 function renderHistoryLabel(){
   const slider = document.getElementById('historySlider');
-  const last = historyEntries.length - 1;
-  const i = Math.max(0, Math.min(last, +slider.value));
-  const e = historyEntries[i];
-  const isLatest = i === last;
+  updateHistoryFill();
+  const month = currentHistoryMonth();
+  const local = month ? Math.max(0, Math.min(month.entries.length - 1, +slider.value || 0)) : -1;
+  const g = local >= 0 ? month.entries[local].globalIndex : -1;
+  const e = g >= 0 ? historyEntries[g] : null;
+  const isLatest = g === historyEntries.length - 1;
   const dateEl = document.getElementById('historyDate');
   dateEl.textContent = e ? (isLatest ? 'Latest' : 'Viewing '+fmtDay(e.date)) : '—';
   dateEl.classList.toggle('viewing', !isLatest);
   document.getElementById('historyLatest').disabled = isLatest;
   document.getElementById('historyChanges').textContent = e && e.changes ? e.changes.map(c=>'• '+c).join('\n') : '';
-  document.querySelectorAll('.history-tick').forEach((t,ti)=>t.classList.toggle('current', ti===i));
+  document.querySelectorAll('.history-tick').forEach((t, ti)=>t.classList.toggle('current', ti === local));
 }
 
 function applySnapshot(snap){
@@ -985,8 +1084,7 @@ async function viewHistory(i){
     }catch(err){
       console.warn('Failed to load snapshot '+e.date+':', err);
       if(req !== historyReq) return;
-      document.getElementById('historySlider').value = String(currentHistoryIndex);
-      renderHistoryLabel();
+      syncHistoryUIToGlobal(currentHistoryIndex);
       return;
     }
     if(req !== historyReq) return;
@@ -1000,8 +1098,7 @@ function viewLatest(){
   ++historyReq;
   if(latestData) applySnapshot(latestData);
   currentHistoryIndex = loadedHistoryIndex = historyEntries.length - 1;
-  document.getElementById('historySlider').value = String(currentHistoryIndex);
-  renderHistoryLabel();
+  syncHistoryUIToGlobal(currentHistoryIndex);
 }
 
 function refresh(){

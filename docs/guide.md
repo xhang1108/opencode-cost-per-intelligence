@@ -37,12 +37,13 @@ The earliest node is the exception: `data/history/2026-11-21.json` (entry date 2
 - **Go price / Original price** — switches the chart's cost axis. Only Go price can be discounted; Original (AA list) price stays untouched. The `N% off` row badge renders in Go mode only.
 - **Free models ($0/task)** — $0 has no position on a log axis, so free rows are drawn in their own FREE column one decade left of the cheapest paid price; a dashed rule marks where the paid scale starts, and a Go free row gets label priority. In the combined view, Original price hides the free row, which would otherwise duplicate the AA list-price row; the Go-only view keeps it.
 - **With discount / No discount** — fixed next to the Go price switch in both price modes; it never moves or hides. It is usable only for **Go price + Go/All filter + a snapshot with discounts**. Otherwise it greys out with a reason on hover: `Discount applies to Go price only` (Original price), `AA provider models have no Go discount` (AA filter), or `No discount available for this snapshot` (older snapshot). In the usable state it toggles `go_effective_cost_per_task_discounted` vs `go_effective_cost_per_task`. The `Go $/task` header gains a `(disc.)` suffix only when the current view's rows carry a discount, so the AA filter stays plain even on a discounted snapshot. Disabled, it shows no selected option — thumb hidden, `.on` cleared, `aria-disabled` set — and re-enabling restores the last choice.
-- **Snapshot history** — slider defaults to Latest. It updates its label during the drag and lazy-loads `data/history/<date>.json` on release; tick labels are clickable shortcuts. Dates render as `21 NOV 2026`, and the earliest node carries a `DAY 1` badge. **Back to latest** restores the live `merged.json`. Tick tooltips show that day's changes.
+- **Snapshot history** — per-month slider, defaults to the latest month and its latest stop. Within a month it stops only on snapshot days (no-snapshot days are skipped) and tick labels show the day number, aligned under their slider stops; narrow widths stagger them onto two rows instead of dropping any. **Prev/Next** switch months and land on the snapshot nearest the current day-of-month. It updates its label during the drag and lazy-loads `data/history/<date>.json` on release; tick labels are clickable shortcuts. The earliest node carries a `DAY 1` badge. **Back to latest** returns to the latest month and restores the live `merged.json`. Tick tooltips show that day's changes.
 
 ## Local verification
 
 ```sh
 python -m http.server 8899 --bind 127.0.0.1
 # open http://127.0.0.1:8899/index.html
+node --test scripts/test_history.mjs   # history grouping/alignment/fill regression (10 tests)
 python scripts/save_history.py   # expect "no meaningful change" after a rebuild
 ```
