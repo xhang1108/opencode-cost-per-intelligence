@@ -19,6 +19,11 @@
     "contributor": false,
     "limited_regions": false
   },
+  "DeepSeek V4.1 Flash 1214": {
+    "limit": 100.0,
+    "contributor": false,
+    "limited_regions": false
+  },
   "GLM-5.3": {
     "limit": 200.0,
     "contributor": false,
@@ -116,12 +121,12 @@
   },
   "Muse Spark 1.2": {
     "limit": 60.0,
-    "contributor": true,
+    "contributor": false,
     "limited_regions": true
   },
   "Muse Spark 1.3": {
     "limit": 60.0,
-    "contributor": true,
+    "contributor": false,
     "limited_regions": true
   },
   "Qwen3.7 Plus": {
