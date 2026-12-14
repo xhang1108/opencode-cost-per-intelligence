@@ -254,6 +254,7 @@ rows.sort(key=lambda r: r['cost_per_intelligence_point'])
 # (verified against aa-models.json); anything else fails the build so CI
 # turns red until it is aliased or explicitly allowlisted with a reason.
 KNOWN_NO_AA_SCORE = {
+    'DeepSeek V4.1 Flash 1214': 'Go serves 1214; AA scored 1017 only',
     'Iceman Free': 'no AA entry',
     'LongCat-2.5': 'AA has 2.0 only, unscored',
     'Muse Spark 1.2': 'AA 1.2 entry unscored',
