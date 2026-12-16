@@ -254,12 +254,13 @@ rows.sort(key=lambda r: r['cost_per_intelligence_point'])
 # (verified against aa-models.json); anything else fails the build so CI
 # turns red until it is aliased or explicitly allowlisted with a reason.
 KNOWN_NO_AA_SCORE = {
-    'DeepSeek V4.1 Flash 1214': 'Go serves 1214; AA scored 1017 only',
-    'Iceman Free': 'no AA entry',
-    'LongCat-2.5': 'AA has 2.0 only, unscored',
-    'Muse Spark 1.2': 'AA 1.2 entry unscored',
-    'Qwen3.7 Plus': 'AA entry unscored',
-    'SubQ Savant 1.4 Free': 'no AA entry',
+    # name -> (AA status shown on the site, note when the status alone is ambiguous)
+    'DeepSeek V4.1 Flash 1214': ('Different version scored', 'Go serves 1214; AA scored 1017 only'),
+    'Iceman Free': ('No AA entry', ''),
+    'LongCat-2.5': ('No AA entry', 'AA has 2.0 only, unscored'),
+    'Muse Spark 1.2': ('AA entry unscored', ''),
+    'Qwen3.7 Plus': ('AA entry unscored', ''),
+    'SubQ Savant 1.4 Free': ('No AA entry', ''),
 }
 go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
 # A Go model counts as captured when a merged row's go_model starts with it,
@@ -283,13 +284,32 @@ if alert:
     print('ACTION REQUIRED - uncaptured Go models need an alias or a KNOWN_NO_AA_SCORE entry:', ', '.join(alert))
     raise SystemExit(1)
 
+# Go models with no AA score cannot be charted (no Intelligence Index or
+# cost/task), but they are real Go offerings — publish them as a separate
+# aa_missing list instead of dropping them silently. Reaching this point
+# means every uncaptured model is allowlisted above with a status.
+aa_missing = []
+for g in sorted(uncaptured):
+    status, note = KNOWN_NO_AA_SCORE[g]
+    limit, contributor, limited = go_value(GO[g])
+    aa_missing.append({
+        'name': g,
+        'go_monthly_limit': limit,
+        'contributor': contributor,
+        'go_limited_regions': limited,
+        'aa_status': status,
+        'aa_note': note,
+    })
+
 with open(os.path.join(BASE,'data','merged.json'),'w',encoding='utf-8') as f:
     json.dump({'intelligence_index_version': AA.get('intelligence_index_version'), 'plan_price': PLAN_PRICE,
-               'snapshot_date': snapshot_date(), 'build_date': datetime.now().strftime('%Y-%m-%d'), 'rows': rows}, f, ensure_ascii=False, indent=2)
+               'snapshot_date': snapshot_date(), 'build_date': datetime.now().strftime('%Y-%m-%d'), 'rows': rows,
+               'aa_missing': aa_missing}, f, ensure_ascii=False, indent=2)
 
 print('total scored:', len(rows))
 print('Go:', sum(1 for r in rows if r['cost_source'].startswith('Go')))
 print('AA provider:', sum(1 for r in rows if r['cost_source']=='AA provider'))
+print('aa_missing (Go, no AA score):', len(aa_missing))
 _disc = [r for r in rows if r['console_discount_ratio'] is not None]
 if _disc:
     _src = {s: sum(1 for r in _disc if r['console_discount_source'] == s) for s in ('aa', 'page', 'label')}

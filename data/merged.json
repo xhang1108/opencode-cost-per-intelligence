@@ -2,7 +2,7 @@
   "intelligence_index_version": 5,
   "plan_price": 10.0,
   "snapshot_date": "2026-12-15",
-  "build_date": "2026-12-14",
+  "build_date": "2026-12-16",
   "rows": [
     {
       "name": "Command A+",
@@ -4228,6 +4228,56 @@
       "console_discount_ratio": null,
       "console_discount_source": null,
       "go_effective_cost_per_task_discounted": null
+    }
+  ],
+  "aa_missing": [
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "go_monthly_limit": 100.0,
+      "contributor": false,
+      "go_limited_regions": false,
+      "aa_status": "Different version scored",
+      "aa_note": "Go serves 1214; AA scored 1017 only"
+    },
+    {
+      "name": "Iceman Free",
+      "go_monthly_limit": null,
+      "contributor": true,
+      "go_limited_regions": false,
+      "aa_status": "No AA entry",
+      "aa_note": ""
+    },
+    {
+      "name": "LongCat-2.5",
+      "go_monthly_limit": 60.0,
+      "contributor": false,
+      "go_limited_regions": false,
+      "aa_status": "No AA entry",
+      "aa_note": "AA has 2.0 only, unscored"
+    },
+    {
+      "name": "Muse Spark 1.2",
+      "go_monthly_limit": 60.0,
+      "contributor": false,
+      "go_limited_regions": true,
+      "aa_status": "AA entry unscored",
+      "aa_note": ""
+    },
+    {
+      "name": "Qwen3.7 Plus",
+      "go_monthly_limit": 60.0,
+      "contributor": false,
+      "go_limited_regions": false,
+      "aa_status": "AA entry unscored",
+      "aa_note": ""
+    },
+    {
+      "name": "SubQ Savant 1.4 Free",
+      "go_monthly_limit": null,
+      "contributor": false,
+      "go_limited_regions": true,
+      "aa_status": "No AA entry",
+      "aa_note": ""
     }
   ]
 }

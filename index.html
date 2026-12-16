@@ -159,6 +159,8 @@
   .go-badge{display:inline-block;margin-left:6px;padding:0 4px;border:.5px solid var(--border);border-radius:4px;font-family:var(--mono);font-size:10px;line-height:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--success);vertical-align:1px}
   .go-badge.contrib{color:var(--warning);border-color:var(--warning);opacity:.8}
   .go-badge.discount{color:var(--accent);border-color:var(--accent);opacity:.9}
+  #aaMissingTbl th{cursor:default}
+  #aaMissingTbl th:hover{color:var(--faint)}
   .hide-btn{padding:2px 6px;font-size:10px;opacity:var(--dim)}
   tr:hover .hide-btn{opacity:1}
   .foot{font-family:var(--mono);font-size:10px;color:var(--faint);line-height:1.9;margin-top:16px}
@@ -278,6 +280,18 @@
       </tr></thead>
       <tbody></tbody>
     </table>
+  </div>
+
+  <div class="panel" id="aaMissingPanel" hidden>
+    <div class="panel-head">
+      <h2>On Go, awaiting AA score</h2>
+      <span class="note" id="aaMissingCount"></span>
+    </div>
+    <table id="aaMissingTbl">
+      <thead><tr><th>Model</th><th>Go monthly limit</th><th>AA status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="legend">Available on OpenCode Go, but Artificial Analysis has not published a score yet — no Intelligence Index or cost/task to chart.</div>
   </div>
 
   <div class="foot">
@@ -713,6 +727,7 @@ async function init(){
   renderLegend();
   renderChart(filteredRows());
   renderTable();
+  renderAaMissing();
   initHistory();
 
   const canvas = document.getElementById('chart');
@@ -1066,6 +1081,7 @@ function applySnapshot(snap){
   renderLegend();
   renderChart(filteredRows());
   renderTable();
+  renderAaMissing();
 }
 
 async function viewHistory(i){
@@ -1336,6 +1352,23 @@ function renderTable(){
     ? `<tr><td class="empty" colspan="6">No models match “${esc(searchQuery)}” — <button class="act" data-clear-search>Clear search</button></td></tr>`
     : `<tr><td class="empty" colspan="6">Nothing visible — <button class="act" data-show-all>Show all</button></td></tr>`;
   document.getElementById('searchCount').textContent = searchQuery ? `${rows.length} / ${filteredRows().length} models` : '';
+}
+
+function renderAaMissing(){
+  const panel = document.getElementById('aaMissingPanel');
+  const list = (data && data.aa_missing) || [];  // older snapshots predate aa_missing
+  panel.hidden = !list.length;
+  if(!list.length) return;
+  document.getElementById('aaMissingCount').textContent = list.length + (list.length === 1 ? ' model' : ' models');
+  document.querySelector('#aaMissingTbl tbody').innerHTML = list.map(m=>{
+    const limit = m.go_monthly_limit == null
+      ? '<span class="src-go">Free</span>'
+      : '$' + (Number.isInteger(m.go_monthly_limit) ? m.go_monthly_limit : m.go_monthly_limit.toFixed(1));
+    const badges = (m.contributor ? '<span class="go-badge contrib">Contributor</span>' : '')
+      + (m.go_limited_regions ? '<span class="go-badge" title="Limited regions">Limited regions</span>' : '');
+    const note = m.aa_note ? `<div class="note">${esc(m.aa_note)}</div>` : '';
+    return `<tr><td class="name">${esc(m.name)}${badges}</td><td class="num">${limit}</td><td>${esc(m.aa_status)}${note}</td></tr>`;
+  }).join('');
 }
 init();
 </script>
