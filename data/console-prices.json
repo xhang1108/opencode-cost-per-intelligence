@@ -186,6 +186,17 @@
     "free": false,
     "label_pct": 60
   },
+  "deepseekv41flashfast": {
+    "name": "DeepSeek V4.1 Flash Fast",
+    "input": 0.6,
+    "output": 2.4,
+    "cache_read": 0.012,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
   "deepseekv41flashfree": {
     "name": "DeepSeek V4.1 Flash Free",
     "input": 0.0,

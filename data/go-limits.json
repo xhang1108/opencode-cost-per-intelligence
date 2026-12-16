@@ -14,13 +14,13 @@
     "contributor": false,
     "limited_regions": false
   },
-  "DeepSeek V4.1 Flash 1017": {
+  "DeepSeek V4.1 Flash 1214": {
     "limit": 100.0,
     "contributor": false,
     "limited_regions": false
   },
-  "DeepSeek V4.1 Flash 1214": {
-    "limit": 100.0,
+  "DeepSeek V4.1 Flash 1214 Fast": {
+    "limit": 20.0,
     "contributor": false,
     "limited_regions": false
   },
