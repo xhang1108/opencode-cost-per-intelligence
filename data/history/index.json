@@ -121,14 +121,12 @@
     },
     {
       "date": "2026-12-16",
-      "snapshot_date": "2026-12-16",
+      "snapshot_date": "2026-12-17",
       "build_date": "2026-12-16",
       "changes": [
-        "DeepSeek V4.1 Flash 1017 limit: 100 → none",
-        "DeepSeek V4.1 Flash 1214 limit: none → 100",
-        "DeepSeek V4.1 Flash 1017 discount: 60% → none",
-        "DeepSeek V4.1 Flash 1214 discount: none → 60%",
-        "AA models added: deepseek-v4-1-flash"
+        "Muse Ember 1.1 limit: none → 60",
+        "AA models added: muse-spark-1-3-contributor",
+        "AA models removed: muse-ember-1-1-go-free"
       ]
     }
   ]

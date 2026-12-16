@@ -175,8 +175,8 @@
     "free": false,
     "label_pct": null
   },
-  "deepseekv41flash": {
-    "name": "DeepSeek V4.1 Flash",
+  "deepseekv41flash1214": {
+    "name": "DeepSeek V4.1 Flash 1214",
     "input": 0.12,
     "output": 0.48,
     "cache_read": 0.0024,
@@ -186,8 +186,8 @@
     "free": false,
     "label_pct": 60
   },
-  "deepseekv41flashfast": {
-    "name": "DeepSeek V4.1 Flash Fast",
+  "deepseekv41flash1214fast": {
+    "name": "DeepSeek V4.1 Flash 1214 Fast",
     "input": 0.6,
     "output": 2.4,
     "cache_read": 0.012,
@@ -197,8 +197,8 @@
     "free": false,
     "label_pct": null
   },
-  "deepseekv41flashfree": {
-    "name": "DeepSeek V4.1 Flash Free",
+  "deepseekv41flash1214free": {
+    "name": "DeepSeek V4.1 Flash 1214 Free",
     "input": 0.0,
     "output": 0.0,
     "cache_read": 0.0,
@@ -208,8 +208,8 @@
     "free": true,
     "label_pct": null
   },
-  "deepseekv41flashultrafast": {
-    "name": "DeepSeek V4.1 Flash Ultra Fast",
+  "deepseekv41flash1214ultrafast": {
+    "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
     "input": 1.2,
     "output": 4.8,
     "cache_read": 0.024,

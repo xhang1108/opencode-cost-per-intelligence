@@ -114,19 +114,19 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Muse Ember 1.1 Free": {
-    "limit": null,
+  "Muse Ember 1.1": {
+    "limit": 60.0,
     "contributor": false,
     "limited_regions": true
   },
   "Muse Spark 1.2": {
     "limit": 60.0,
-    "contributor": false,
+    "contributor": true,
     "limited_regions": true
   },
   "Muse Spark 1.3": {
     "limit": 60.0,
-    "contributor": false,
+    "contributor": true,
     "limited_regions": true
   },
   "Qwen3.7 Plus": {
