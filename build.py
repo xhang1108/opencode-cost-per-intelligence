@@ -255,12 +255,17 @@ rows.sort(key=lambda r: r['cost_per_intelligence_point'])
 # turns red until it is aliased or explicitly allowlisted with a reason.
 KNOWN_NO_AA_SCORE = {
     # name -> (AA status shown on the site, note when the status alone is ambiguous)
-    'DeepSeek V4.1 Flash 1214': ('Different version scored', 'Go serves 1214; AA scored 1017 only'),
     'Iceman Free': ('No AA entry', ''),
     'LongCat-2.5': ('No AA entry', 'AA has 2.0 only, unscored'),
     'Muse Spark 1.2': ('AA entry unscored', ''),
     'Qwen3.7 Plus': ('AA entry unscored', ''),
     'SubQ Savant 1.4 Free': ('No AA entry', ''),
+}
+
+# Go tiers deliberately unlisted anywhere (neither merged rows nor aa_missing):
+# same AA model as the base listing, only the Go allowance/serving differs.
+GO_EXCLUDED = {
+    'DeepSeek V4.1 Flash 1214 Fast',
 }
 go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
 # A Go model counts as captured when a merged row's go_model starts with it,
@@ -278,7 +283,7 @@ actionable = [g for g in uncaptured
                     for m in scored_aa)]
 # Fail on any uncaptured model not allowlisted above, and on an allowlisted
 # model that has since gained a slug-detectable AA score (needs an alias now).
-unknown = [g for g in uncaptured if g not in KNOWN_NO_AA_SCORE]
+unknown = [g for g in uncaptured if g not in KNOWN_NO_AA_SCORE and g not in GO_EXCLUDED]
 alert = sorted(set(unknown) | {g for g in actionable if g in KNOWN_NO_AA_SCORE})
 if alert:
     print('ACTION REQUIRED - uncaptured Go models need an alias or a KNOWN_NO_AA_SCORE entry:', ', '.join(alert))
@@ -287,9 +292,11 @@ if alert:
 # Go models with no AA score cannot be charted (no Intelligence Index or
 # cost/task), but they are real Go offerings — publish them as a separate
 # aa_missing list instead of dropping them silently. Reaching this point
-# means every uncaptured model is allowlisted above with a status.
+# means every uncaptured model is allowlisted above or excluded via GO_EXCLUDED.
 aa_missing = []
 for g in sorted(uncaptured):
+    if g not in KNOWN_NO_AA_SCORE:
+        continue
     status, note = KNOWN_NO_AA_SCORE[g]
     limit, contributor, limited = go_value(GO[g])
     aa_missing.append({
