@@ -2,7 +2,7 @@
 
 ## Data flow
 
-CI (`.github/workflows/refresh.yml`, daily 03:23 UTC) runs:
+CI (`.github/workflows/refresh.yml`, twice daily at 03:23 & 15:23 UTC) runs:
 
 1. `scripts/fetch_aa.py` — Artificial Analysis `cost_per_task` (list price) → `data/aa-models.json`
 2. `scripts/fetch_go.py` — Go monthly allowance from the public `opencode.ai/inference/go/v1/models` API (no key); `opencode.ai/console/go.md` supplies row names and a fallback for models the API omits → `data/go-limits.json`

@@ -2,7 +2,7 @@ name: refresh-data
 
 on:
   schedule:
-    - cron: '23 3 * * *' # 03:23 UTC = 11:23 Asia/Taipei, daily
+    - cron: '23 3,15 * * *' # 03:23 & 15:23 UTC = 11:23 & 23:23 Asia/Taipei, twice daily
   workflow_dispatch:
 
 permissions:

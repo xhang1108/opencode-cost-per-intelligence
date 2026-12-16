@@ -31,6 +31,6 @@ One model at a time: assumes the whole allowance is spent on that model, and unu
 
 ## Refresh
 
-Daily 03:23 UTC (11:23 Taipei) and on `workflow_dispatch`: fetch → build → commit `data/` only when it changed. Needs the `AA_API_KEY` repo secret.
+Twice daily at 03:23 & 15:23 UTC (11:23 & 23:23 Taipei) and on `workflow_dispatch`: fetch → build → commit `data/` only when it changed. Needs the `AA_API_KEY` repo secret.
 
 Unofficial; not affiliated with OpenCode / SST.
