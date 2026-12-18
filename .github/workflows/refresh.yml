@@ -26,7 +26,17 @@ jobs:
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
         run: |
+          set +e
           python scripts/fetch_aa.py
+          aa_status=$?
+          set -e
+          if [ "$aa_status" -eq 75 ]; then
+            echo "::notice title=AA refresh deferred::Artificial Analysis index rollout is incomplete; keeping the previous snapshot and retrying on the next schedule."
+            exit 0
+          fi
+          if [ "$aa_status" -ne 0 ]; then
+            exit "$aa_status"
+          fi
           python scripts/fetch_go.py
           python scripts/fetch_console.py
           python build.py

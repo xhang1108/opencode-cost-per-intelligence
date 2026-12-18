@@ -10,6 +10,8 @@ CI (`.github/workflows/refresh.yml`, twice daily at 03:23 & 15:23 UTC) runs:
 4. `build.py` — merges the three into `data/merged.json`
 5. `scripts/save_history.py` — stores a snapshot only when a meaningful fact changes
 
+If Artificial Analysis bumps `intelligence_index_version` while only part of the catalog has scores, `fetch_aa.py` exits 75 without overwriting the previous snapshot; the workflow logs a notice, skips the rest of the refresh, and lets the next scheduled run retry. Same-version coverage drops still fail hard.
+
 `data/merged.json` carries two cost stories:
 
 - `go_effective_cost_per_task` — Go subscription value (`AA cost × $10 / monthly limit`).
