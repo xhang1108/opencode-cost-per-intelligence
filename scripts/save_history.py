@@ -52,11 +52,23 @@ def signature(merged):
         cost = row.get('aa_cost_per_task')
         if isinstance(cost, (int, float)) and cost > 0:
             aa_costs[row['slug']] = cost
+    # aa_missing models still carry their real Go limit; key it the same way
+    # as rows so rows -> aa_missing (AA unscored) is not a limit change.
+    missing = []
+    for x in merged.get('aa_missing') or []:
+        name = re.sub(r'\bNew\b', '', x.get('name') or '')
+        name = re.sub(r'\s+', ' ', name).strip()
+        if not name:
+            continue
+        missing.append(name)
+        if x.get('go_monthly_limit') is not None:
+            limits[name] = x['go_monthly_limit']
     return {
         'ii_version': merged.get('intelligence_index_version'),
         'go_limits': sorted([name, value] for name, value in limits.items()),
         'discounts': sorted([name, value] for name, value in discounts.items()),
         'aa_costs': aa_costs,
+        'aa_missing': sorted(missing),
     }
 
 
@@ -79,13 +91,24 @@ def diff_signatures(old, new):
     lines = []
     if old.get('ii_version') != new.get('ii_version'):
         lines.append(f'AA version: {fmt_version(old.get("ii_version"))} → {fmt_version(new.get("ii_version"))}')
-    for label, key, suffix in (('limit', 'go_limits', ''), ('discount', 'discounts', '%')):
-        before = {name: value for name, value in old.get(key) or []}
-        after = {name: value for name, value in new.get(key) or []}
-        for name in sorted(set(before) | set(after)):
-            was, now = before.get(name), after.get(name)
-            if was != now:
-                lines.append(f'{name} {label}: {fmt(was, suffix)} → {fmt(now, suffix)}')
+    before = {name: value for name, value in old.get('go_limits') or []}
+    after = {name: value for name, value in new.get('go_limits') or []}
+    for name in sorted(set(before) | set(after)):
+        was, now = before.get(name), after.get(name)
+        if was != now:
+            lines.append(f'{name} limit: {fmt(was)} → {fmt(now)}')
+    # A discount is only measurable on a scored row; if a model sits in
+    # aa_missing on either side, its discount appearing/vanishing reflects
+    # AA scoring coverage, not a Console price change — do not report it.
+    skip_discount = set(old.get('aa_missing') or []) | set(new.get('aa_missing') or [])
+    before = {name: value for name, value in old.get('discounts') or []}
+    after = {name: value for name, value in new.get('discounts') or []}
+    for name in sorted(set(before) | set(after)):
+        if name in skip_discount:
+            continue
+        was, now = before.get(name), after.get(name)
+        if was != now:
+            lines.append(f'{name} discount: {fmt(was, "%")} → {fmt(now, "%")}')
     # AA cost/task: report only material moves so a refresh doesn't churn nodes.
     old_costs, new_costs = old.get('aa_costs') or {}, new.get('aa_costs') or {}
     added = sorted(set(new_costs) - set(old_costs))

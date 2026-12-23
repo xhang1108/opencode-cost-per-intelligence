@@ -268,6 +268,8 @@ KNOWN_NO_AA_SCORE = {
     'MiniMax-M3': ('AA entry unscored', ''),
     'Qwen3.8 Flash': ('AA entry unscored', ''),
     'Qwen3.8 Max': ('AA entry unscored', ''),
+    'GLM-5.3': ('AA entry unscored', ''),
+    'Kimi K3': ('AA entry unscored', ''),
 }
 
 # Go tiers deliberately unlisted anywhere (neither merged rows nor aa_missing):
@@ -278,19 +280,33 @@ GO_EXCLUDED = {
     'Kimi K3.1 Pro Fast',
 }
 go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
-# A Go model counts as captured when a merged row's go_model starts with it,
-# so renamed/badged variants (e.g. "Beam" -> "Beam Contributor") do not
-# create false uncaptured entries.
-go_in_merged_norm = [norm(v) for v in go_in_merged]
+# A Go model counts as captured only on an exact go_model match, plus the one
+# renamed display ("Beam" -> "Beam Contributor" via GO_DISPLAY). A prefix
+# match swallows siblings: GLM-5.3-Flash captured GLM-5.3 (and Kimi K3.1 Pro
+# captured Kimi K3), hiding both from aa_missing once AA left them unscored.
+go_in_merged_norm = {norm(v) for v in go_in_merged}
 uncaptured = sorted(g for g in GO
-                    if not any(norm(g) and m.startswith(norm(g)) for m in go_in_merged_norm))
+                    if norm(g) not in go_in_merged_norm
+                    and norm(g) + 'contributor' not in go_in_merged_norm)
 if uncaptured:
     print('uncaptured Go models:', ', '.join(uncaptured))
 scored_aa = [m for m in AA['models']
              if m.get('intelligence_index') is not None and m.get('cost_per_task') is not None]
+TIER_SUFFIXES = ('nonreasoning', 'reasoning', 'xhigh', 'high', 'medium', 'low', 'minimal', 'max')
+def slug_base(slug):
+    s = norm(slug)
+    changed = True
+    while changed:
+        changed = False
+        for suf in TIER_SUFFIXES:
+            if s.endswith(suf) and len(s) > len(suf):
+                s = s[:-len(suf)]
+                changed = True
+    return s
+# Require tier-stripped slug equality: a substring match would credit
+# GLM-5.3-Flash's score to GLM-5.3.
 actionable = [g for g in uncaptured
-              if any(norm(g) and (norm(g) in norm(m['slug']) or norm(m['slug']) in norm(g))
-                    for m in scored_aa)]
+              if any(slug_base(m['slug']) == norm(g) for m in scored_aa)]
 # Fail on any uncaptured model not allowlisted above, and on an allowlisted
 # model that has since gained a slug-detectable AA score (needs an alias now).
 unknown = [g for g in uncaptured if g not in KNOWN_NO_AA_SCORE and g not in GO_EXCLUDED]

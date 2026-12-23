@@ -2765,6 +2765,14 @@
       "aa_note": ""
     },
     {
+      "name": "GLM-5.3",
+      "go_monthly_limit": 200.0,
+      "contributor": false,
+      "go_limited_regions": false,
+      "aa_status": "AA entry unscored",
+      "aa_note": ""
+    },
+    {
       "name": "GPT-5.6 Luna",
       "go_monthly_limit": 15.0,
       "contributor": false,
@@ -2786,6 +2794,14 @@
       "contributor": true,
       "go_limited_regions": false,
       "aa_status": "No AA entry",
+      "aa_note": ""
+    },
+    {
+      "name": "Kimi K3",
+      "go_monthly_limit": 15.0,
+      "contributor": false,
+      "go_limited_regions": false,
+      "aa_status": "AA entry unscored",
       "aa_note": ""
     },
     {
