@@ -260,12 +260,22 @@ KNOWN_NO_AA_SCORE = {
     'Muse Spark 1.2': ('AA entry unscored', ''),
     'Qwen3.7 Plus': ('AA entry unscored', ''),
     'SubQ Savant 1.4 Free': ('No AA entry', ''),
+    'DeepSeek V4 Pro': ('AA entry unscored', ''),
+    'GPT-5.6 Luna': ('AA entry unscored', ''),
+    'Gemini 4 Argon': ('AA entry unscored', ''),
+    'MiMo-V2.6-Flash': ('AA entry unscored', ''),
+    'MiniMax M3.1 Flash': ('AA entry unscored', ''),
+    'MiniMax-M3': ('AA entry unscored', ''),
+    'Qwen3.8 Flash': ('AA entry unscored', ''),
+    'Qwen3.8 Max': ('AA entry unscored', ''),
 }
 
 # Go tiers deliberately unlisted anywhere (neither merged rows nor aa_missing):
 # same AA model as the base listing, only the Go allowance/serving differs.
 GO_EXCLUDED = {
     'DeepSeek V4.1 Flash 1214 Fast',
+    'GLM-5.3 Fast',
+    'Kimi K3.1 Pro Fast',
 }
 go_in_merged = {r.get('go_model') for r in rows if r.get('go_model')}
 # A Go model counts as captured when a merged row's go_model starts with it,
