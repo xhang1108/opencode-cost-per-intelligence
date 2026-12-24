@@ -65,7 +65,8 @@ GO_ALIASES = {
     # "New" is a Go badge, not part of the product name; match the stripped form first.
     'tencenthy4': ['Hy4', 'Hy4 New'],
     # AA Tencent Hy4 Flash / Go Hy4 flash — canonical tencent/hy4-flash (release 2026-11-30).
-    'tencenthy4flash': ['Hy4 flash', 'Hy4 flash New'],
+    # Go renamed the display name to Hy4.1 flash (same API id hy4-flash, same limit).
+    'tencenthy4flash': ['Hy4.1 flash', 'Hy4 flash', 'Hy4 flash New'],
     # AA Muse Ember 1.1 (Max) / Go Muse Ember 1.1 Free — canonical meta/muse-ember-1.1
     # (AA release 2026-12-08); the "1.1 Free" suffix breaks the prefix match.
     'museember11max': ['Muse Ember 1.1 Free'],
@@ -259,7 +260,7 @@ KNOWN_NO_AA_SCORE = {
     'LongCat-2.5': ('No AA entry', 'AA has 2.0 only, unscored'),
     'Muse Spark 1.2': ('AA entry unscored', ''),
     'Qwen3.7 Plus': ('AA entry unscored', ''),
-    'SubQ Savant 1.4 Free': ('No AA entry', ''),
+    'SubQ Savant 1.4': ('No AA entry', ''),
     'DeepSeek V4 Pro': ('AA entry unscored', ''),
     'GPT-5.6 Luna': ('AA entry unscored', ''),
     'Gemini 4 Argon': ('AA entry unscored', ''),
