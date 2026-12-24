@@ -69,7 +69,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Hy4 flash": {
+  "Hy4.1 flash": {
     "limit": 100.0,
     "contributor": false,
     "limited_regions": false
@@ -159,8 +159,13 @@
     "contributor": false,
     "limited_regions": false
   },
-  "SubQ Savant 1.4 Free": {
-    "limit": null,
+  "SubQ Savant 1.4": {
+    "limit": 30.0,
+    "contributor": false,
+    "limited_regions": true
+  },
+  "SubQ Savant 1.5": {
+    "limit": 30.0,
     "contributor": false,
     "limited_regions": true
   }
