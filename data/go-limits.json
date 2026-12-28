@@ -52,7 +52,7 @@
   "GPT-6 Luna": {
     "limit": 15.0,
     "contributor": false,
-    "limited_regions": false
+    "limited_regions": true
   },
   "Gemini 4 Argon": {
     "limit": 15.0,
