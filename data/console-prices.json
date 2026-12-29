@@ -1209,6 +1209,28 @@
     "free": false,
     "label_pct": null
   },
+  "subqsavant14": {
+    "name": "SubQ Savant 1.4",
+    "input": 0.1,
+    "output": 0.5,
+    "cache_read": 0.01,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
+  "subqsavant15": {
+    "name": "SubQ Savant 1.5",
+    "input": 0.1,
+    "output": 0.5,
+    "cache_read": 0.01,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
+    "free": false,
+    "label_pct": null
+  },
   "tidepoolalphafree": {
     "name": "Tidepool Alpha Free",
     "input": 0.0,

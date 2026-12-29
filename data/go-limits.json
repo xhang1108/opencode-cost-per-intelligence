@@ -160,12 +160,12 @@
     "limited_regions": false
   },
   "SubQ Savant 1.4": {
-    "limit": 30.0,
+    "limit": 60.0,
     "contributor": false,
     "limited_regions": true
   },
   "SubQ Savant 1.5": {
-    "limit": 30.0,
+    "limit": 60.0,
     "contributor": false,
     "limited_regions": true
   }
