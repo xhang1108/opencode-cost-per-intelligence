@@ -65,7 +65,7 @@
     "limited_regions": true
   },
   "Hy4": {
-    "limit": 60.0,
+    "limit": 15.0,
     "contributor": false,
     "limited_regions": false
   },

@@ -171,6 +171,14 @@
       "changes": [
         "AA models added: deepseek-v4-1-flash-non-reasoning, kimi-k3-2-flash-high, kimi-k3-2-flash-low, kimi-k3-2-flash-medium, kimi-k3-2-flash-xhigh, ling-3-3-flash"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "snapshot_date": "2026-12-31",
+      "build_date": "2026-12-30",
+      "changes": [
+        "Hy4 limit: 60 → 15"
+      ]
     }
   ]
 }
