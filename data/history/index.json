@@ -179,6 +179,14 @@
       "changes": [
         "Hy4 limit: 60 → 15"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "snapshot_date": "2027-01-01",
+      "build_date": "2026-12-31",
+      "changes": [
+        "AA models added: grok-5"
+      ]
     }
   ]
 }
