@@ -298,36 +298,36 @@
   },
   "gemini36flash": {
     "name": "Gemini 3.6 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_read": 0.075,
-    "list_input": 1.5,
-    "list_output": 7.5,
-    "list_cache_read": 0.15,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_read": 0.15,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
     "free": false,
-    "label_pct": 50
+    "label_pct": null
   },
   "gemini37flash": {
     "name": "Gemini 3.7 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_read": 0.075,
-    "list_input": 1.5,
-    "list_output": 7.5,
-    "list_cache_read": 0.15,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_read": 0.15,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
     "free": false,
-    "label_pct": 50
+    "label_pct": null
   },
   "gemini38flash": {
     "name": "Gemini 3.8 Flash",
-    "input": 0.75,
-    "output": 3.75,
-    "cache_read": 0.075,
-    "list_input": 1.5,
-    "list_output": 7.5,
-    "list_cache_read": 0.15,
+    "input": 1.5,
+    "output": 7.5,
+    "cache_read": 0.15,
+    "list_input": null,
+    "list_output": null,
+    "list_cache_read": null,
     "free": false,
-    "label_pct": 50
+    "label_pct": null
   },
   "gemini4argon": {
     "name": "Gemini 4 Argon",
@@ -405,17 +405,6 @@
     "list_cache_read": 0.26,
     "free": false,
     "label_pct": 60
-  },
-  "glm53fast": {
-    "name": "GLM 5.3 Fast",
-    "input": 2.8,
-    "output": 8.8,
-    "cache_read": 0.52,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": false,
-    "label_pct": null
   },
   "glm53flash": {
     "name": "GLM 5.3 Flash",
@@ -870,14 +859,14 @@
   },
   "jev116": {
     "name": "Jev 1.16",
-    "input": 0.021,
+    "input": 0.042,
     "output": 0.0,
     "cache_read": null,
-    "list_input": 0.042,
+    "list_input": null,
     "list_output": null,
     "list_cache_read": null,
     "free": false,
-    "label_pct": 50
+    "label_pct": null
   },
   "kimik25": {
     "name": "Kimi K2.5",
@@ -917,17 +906,6 @@
     "input": 2.0,
     "output": 10.0,
     "cache_read": 0.2,
-    "list_input": null,
-    "list_output": null,
-    "list_cache_read": null,
-    "free": false,
-    "label_pct": null
-  },
-  "kimik31profast": {
-    "name": "Kimi K3.1 Pro Fast",
-    "input": 4.0,
-    "output": 20.0,
-    "cache_read": 0.4,
     "list_input": null,
     "list_output": null,
     "list_cache_read": null,
